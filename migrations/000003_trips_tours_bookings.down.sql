@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS reviews;
+DROP TABLE IF EXISTS itinerary_items;
+DROP TABLE IF EXISTS bookings;
+DROP TABLE IF EXISTS tour_schedules;
+DROP TABLE IF EXISTS itineraries;
+DROP TABLE IF EXISTS trips;

@@ -1,0 +1,6 @@
+.git
+.env
+docs
+bin
+tmp
+Claude-Session

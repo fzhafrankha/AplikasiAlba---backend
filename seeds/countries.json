@@ -1,0 +1,3663 @@
+[
+ {
+  "name": "Afghanistan",
+  "official_name": "Islamic Republic of Afghanistan",
+  "iso2": "AF",
+  "iso3": "AFG",
+  "currency": "AFN",
+  "languages": [
+   "Dari",
+   "Pashto",
+   "Turkmen"
+  ],
+  "flag_emoji": "🇦🇫",
+  "flag_url": "https://flagcdn.com/w320/af.png",
+  "timezone": "Asia/Kabul",
+  "calling_code": "+93"
+ },
+ {
+  "name": "Albania",
+  "official_name": "Republic of Albania",
+  "iso2": "AL",
+  "iso3": "ALB",
+  "currency": "ALL",
+  "languages": [
+   "Albanian"
+  ],
+  "flag_emoji": "🇦🇱",
+  "flag_url": "https://flagcdn.com/w320/al.png",
+  "timezone": "Europe/Tirane",
+  "calling_code": "+355"
+ },
+ {
+  "name": "Algeria",
+  "official_name": "People's Democratic Republic of Algeria",
+  "iso2": "DZ",
+  "iso3": "DZA",
+  "currency": "DZD",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇩🇿",
+  "flag_url": "https://flagcdn.com/w320/dz.png",
+  "timezone": "Africa/Algiers",
+  "calling_code": "+213"
+ },
+ {
+  "name": "American Samoa",
+  "official_name": "American Samoa",
+  "iso2": "AS",
+  "iso3": "ASM",
+  "currency": "USD",
+  "languages": [
+   "English",
+   "Samoan"
+  ],
+  "flag_emoji": "🇦🇸",
+  "flag_url": "https://flagcdn.com/w320/as.png",
+  "timezone": "Pacific/Pago_Pago",
+  "calling_code": "+1684"
+ },
+ {
+  "name": "Andorra",
+  "official_name": "Principality of Andorra",
+  "iso2": "AD",
+  "iso3": "AND",
+  "currency": "EUR",
+  "languages": [
+   "Catalan"
+  ],
+  "flag_emoji": "🇦🇩",
+  "flag_url": "https://flagcdn.com/w320/ad.png",
+  "timezone": "Europe/Andorra",
+  "calling_code": "+376"
+ },
+ {
+  "name": "Angola",
+  "official_name": "Republic of Angola",
+  "iso2": "AO",
+  "iso3": "AGO",
+  "currency": "AOA",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇦🇴",
+  "flag_url": "https://flagcdn.com/w320/ao.png",
+  "timezone": "Africa/Luanda",
+  "calling_code": "+244"
+ },
+ {
+  "name": "Anguilla",
+  "official_name": "Anguilla",
+  "iso2": "AI",
+  "iso3": "AIA",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇦🇮",
+  "flag_url": "https://flagcdn.com/w320/ai.png",
+  "timezone": "America/Anguilla",
+  "calling_code": "+1264"
+ },
+ {
+  "name": "Antarctica",
+  "official_name": "Antarctica",
+  "iso2": "AQ",
+  "iso3": "ATA",
+  "currency": null,
+  "languages": [],
+  "flag_emoji": "🇦🇶",
+  "flag_url": "https://flagcdn.com/w320/aq.png",
+  "timezone": "Antarctica/McMurdo",
+  "calling_code": null
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "official_name": "Antigua and Barbuda",
+  "iso2": "AG",
+  "iso3": "ATG",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇦🇬",
+  "flag_url": "https://flagcdn.com/w320/ag.png",
+  "timezone": "America/Antigua",
+  "calling_code": "+1268"
+ },
+ {
+  "name": "Argentina",
+  "official_name": "Argentine Republic",
+  "iso2": "AR",
+  "iso3": "ARG",
+  "currency": "ARS",
+  "languages": [
+   "Guaraní",
+   "Spanish"
+  ],
+  "flag_emoji": "🇦🇷",
+  "flag_url": "https://flagcdn.com/w320/ar.png",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "calling_code": "+54"
+ },
+ {
+  "name": "Armenia",
+  "official_name": "Republic of Armenia",
+  "iso2": "AM",
+  "iso3": "ARM",
+  "currency": "AMD",
+  "languages": [
+   "Armenian"
+  ],
+  "flag_emoji": "🇦🇲",
+  "flag_url": "https://flagcdn.com/w320/am.png",
+  "timezone": "Asia/Yerevan",
+  "calling_code": "+374"
+ },
+ {
+  "name": "Aruba",
+  "official_name": "Aruba",
+  "iso2": "AW",
+  "iso3": "ABW",
+  "currency": "AWG",
+  "languages": [
+   "Dutch",
+   "Papiamento"
+  ],
+  "flag_emoji": "🇦🇼",
+  "flag_url": "https://flagcdn.com/w320/aw.png",
+  "timezone": "America/Aruba",
+  "calling_code": "+297"
+ },
+ {
+  "name": "Australia",
+  "official_name": "Commonwealth of Australia",
+  "iso2": "AU",
+  "iso3": "AUS",
+  "currency": "AUD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇦🇺",
+  "flag_url": "https://flagcdn.com/w320/au.png",
+  "timezone": "Australia/Lord_Howe",
+  "calling_code": "+61"
+ },
+ {
+  "name": "Austria",
+  "official_name": "Republic of Austria",
+  "iso2": "AT",
+  "iso3": "AUT",
+  "currency": "EUR",
+  "languages": [
+   "Austro-Bavarian German"
+  ],
+  "flag_emoji": "🇦🇹",
+  "flag_url": "https://flagcdn.com/w320/at.png",
+  "timezone": "Europe/Vienna",
+  "calling_code": "+43"
+ },
+ {
+  "name": "Azerbaijan",
+  "official_name": "Republic of Azerbaijan",
+  "iso2": "AZ",
+  "iso3": "AZE",
+  "currency": "AZN",
+  "languages": [
+   "Azerbaijani",
+   "Russian"
+  ],
+  "flag_emoji": "🇦🇿",
+  "flag_url": "https://flagcdn.com/w320/az.png",
+  "timezone": "Asia/Baku",
+  "calling_code": "+994"
+ },
+ {
+  "name": "Bahamas",
+  "official_name": "Commonwealth of the Bahamas",
+  "iso2": "BS",
+  "iso3": "BHS",
+  "currency": "BSD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇸",
+  "flag_url": "https://flagcdn.com/w320/bs.png",
+  "timezone": "America/Nassau",
+  "calling_code": "+1242"
+ },
+ {
+  "name": "Bahrain",
+  "official_name": "Kingdom of Bahrain",
+  "iso2": "BH",
+  "iso3": "BHR",
+  "currency": "BHD",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇧🇭",
+  "flag_url": "https://flagcdn.com/w320/bh.png",
+  "timezone": "Asia/Bahrain",
+  "calling_code": "+973"
+ },
+ {
+  "name": "Bangladesh",
+  "official_name": "People's Republic of Bangladesh",
+  "iso2": "BD",
+  "iso3": "BGD",
+  "currency": "BDT",
+  "languages": [
+   "Bengali"
+  ],
+  "flag_emoji": "🇧🇩",
+  "flag_url": "https://flagcdn.com/w320/bd.png",
+  "timezone": "Asia/Dhaka",
+  "calling_code": "+880"
+ },
+ {
+  "name": "Barbados",
+  "official_name": "Barbados",
+  "iso2": "BB",
+  "iso3": "BRB",
+  "currency": "BBD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇧",
+  "flag_url": "https://flagcdn.com/w320/bb.png",
+  "timezone": "America/Barbados",
+  "calling_code": "+1246"
+ },
+ {
+  "name": "Belarus",
+  "official_name": "Republic of Belarus",
+  "iso2": "BY",
+  "iso3": "BLR",
+  "currency": "BYN",
+  "languages": [
+   "Belarusian",
+   "Russian"
+  ],
+  "flag_emoji": "🇧🇾",
+  "flag_url": "https://flagcdn.com/w320/by.png",
+  "timezone": "Europe/Minsk",
+  "calling_code": "+375"
+ },
+ {
+  "name": "Belgium",
+  "official_name": "Kingdom of Belgium",
+  "iso2": "BE",
+  "iso3": "BEL",
+  "currency": "EUR",
+  "languages": [
+   "Dutch",
+   "French",
+   "German"
+  ],
+  "flag_emoji": "🇧🇪",
+  "flag_url": "https://flagcdn.com/w320/be.png",
+  "timezone": "Europe/Brussels",
+  "calling_code": "+32"
+ },
+ {
+  "name": "Belize",
+  "official_name": "Belize",
+  "iso2": "BZ",
+  "iso3": "BLZ",
+  "currency": "BZD",
+  "languages": [
+   "Belizean Creole",
+   "English",
+   "Spanish"
+  ],
+  "flag_emoji": "🇧🇿",
+  "flag_url": "https://flagcdn.com/w320/bz.png",
+  "timezone": "America/Belize",
+  "calling_code": "+501"
+ },
+ {
+  "name": "Benin",
+  "official_name": "Republic of Benin",
+  "iso2": "BJ",
+  "iso3": "BEN",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇧🇯",
+  "flag_url": "https://flagcdn.com/w320/bj.png",
+  "timezone": "Africa/Porto-Novo",
+  "calling_code": "+229"
+ },
+ {
+  "name": "Bermuda",
+  "official_name": "Bermuda",
+  "iso2": "BM",
+  "iso3": "BMU",
+  "currency": "BMD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇧🇲",
+  "flag_url": "https://flagcdn.com/w320/bm.png",
+  "timezone": "Atlantic/Bermuda",
+  "calling_code": "+1441"
+ },
+ {
+  "name": "Bhutan",
+  "official_name": "Kingdom of Bhutan",
+  "iso2": "BT",
+  "iso3": "BTN",
+  "currency": "BTN",
+  "languages": [
+   "Dzongkha"
+  ],
+  "flag_emoji": "🇧🇹",
+  "flag_url": "https://flagcdn.com/w320/bt.png",
+  "timezone": "Asia/Thimphu",
+  "calling_code": "+975"
+ },
+ {
+  "name": "Bolivia",
+  "official_name": "Plurinational State of Bolivia",
+  "iso2": "BO",
+  "iso3": "BOL",
+  "currency": "BOB",
+  "languages": [
+   "Aymara",
+   "Guaraní",
+   "Quechua",
+   "Spanish"
+  ],
+  "flag_emoji": "🇧🇴",
+  "flag_url": "https://flagcdn.com/w320/bo.png",
+  "timezone": "America/La_Paz",
+  "calling_code": "+591"
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "official_name": "Bosnia and Herzegovina",
+  "iso2": "BA",
+  "iso3": "BIH",
+  "currency": "BAM",
+  "languages": [
+   "Bosnian",
+   "Croatian",
+   "Serbian"
+  ],
+  "flag_emoji": "🇧🇦",
+  "flag_url": "https://flagcdn.com/w320/ba.png",
+  "timezone": "Europe/Sarajevo",
+  "calling_code": "+387"
+ },
+ {
+  "name": "Botswana",
+  "official_name": "Republic of Botswana",
+  "iso2": "BW",
+  "iso3": "BWA",
+  "currency": "BWP",
+  "languages": [
+   "English",
+   "Tswana"
+  ],
+  "flag_emoji": "🇧🇼",
+  "flag_url": "https://flagcdn.com/w320/bw.png",
+  "timezone": "Africa/Gaborone",
+  "calling_code": "+267"
+ },
+ {
+  "name": "Bouvet Island",
+  "official_name": "Bouvet Island",
+  "iso2": "BV",
+  "iso3": "BVT",
+  "currency": null,
+  "languages": [
+   "Norwegian"
+  ],
+  "flag_emoji": "🇧🇻",
+  "flag_url": "https://flagcdn.com/w320/bv.png",
+  "timezone": null,
+  "calling_code": "+47"
+ },
+ {
+  "name": "Brazil",
+  "official_name": "Federative Republic of Brazil",
+  "iso2": "BR",
+  "iso3": "BRA",
+  "currency": "BRL",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇧🇷",
+  "flag_url": "https://flagcdn.com/w320/br.png",
+  "timezone": "America/Noronha",
+  "calling_code": "+55"
+ },
+ {
+  "name": "British Indian Ocean Territory",
+  "official_name": "British Indian Ocean Territory",
+  "iso2": "IO",
+  "iso3": "IOT",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇮🇴",
+  "flag_url": "https://flagcdn.com/w320/io.png",
+  "timezone": "Indian/Chagos",
+  "calling_code": "+246"
+ },
+ {
+  "name": "British Virgin Islands",
+  "official_name": "Virgin Islands",
+  "iso2": "VG",
+  "iso3": "VGB",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇻🇬",
+  "flag_url": "https://flagcdn.com/w320/vg.png",
+  "timezone": "America/Tortola",
+  "calling_code": "+1284"
+ },
+ {
+  "name": "Brunei",
+  "official_name": "Nation of Brunei, Abode of Peace",
+  "iso2": "BN",
+  "iso3": "BRN",
+  "currency": "BND",
+  "languages": [
+   "Malay"
+  ],
+  "flag_emoji": "🇧🇳",
+  "flag_url": "https://flagcdn.com/w320/bn.png",
+  "timezone": "Asia/Brunei",
+  "calling_code": "+673"
+ },
+ {
+  "name": "Bulgaria",
+  "official_name": "Republic of Bulgaria",
+  "iso2": "BG",
+  "iso3": "BGR",
+  "currency": "EUR",
+  "languages": [
+   "Bulgarian"
+  ],
+  "flag_emoji": "🇧🇬",
+  "flag_url": "https://flagcdn.com/w320/bg.png",
+  "timezone": "Europe/Sofia",
+  "calling_code": "+359"
+ },
+ {
+  "name": "Burkina Faso",
+  "official_name": "Burkina Faso",
+  "iso2": "BF",
+  "iso3": "BFA",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇧🇫",
+  "flag_url": "https://flagcdn.com/w320/bf.png",
+  "timezone": "Africa/Ouagadougou",
+  "calling_code": "+226"
+ },
+ {
+  "name": "Burundi",
+  "official_name": "Republic of Burundi",
+  "iso2": "BI",
+  "iso3": "BDI",
+  "currency": "BIF",
+  "languages": [
+   "French",
+   "Kirundi"
+  ],
+  "flag_emoji": "🇧🇮",
+  "flag_url": "https://flagcdn.com/w320/bi.png",
+  "timezone": "Africa/Bujumbura",
+  "calling_code": "+257"
+ },
+ {
+  "name": "Cambodia",
+  "official_name": "Kingdom of Cambodia",
+  "iso2": "KH",
+  "iso3": "KHM",
+  "currency": "KHR",
+  "languages": [
+   "Khmer"
+  ],
+  "flag_emoji": "🇰🇭",
+  "flag_url": "https://flagcdn.com/w320/kh.png",
+  "timezone": "Asia/Phnom_Penh",
+  "calling_code": "+855"
+ },
+ {
+  "name": "Cameroon",
+  "official_name": "Republic of Cameroon",
+  "iso2": "CM",
+  "iso3": "CMR",
+  "currency": "XAF",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇨🇲",
+  "flag_url": "https://flagcdn.com/w320/cm.png",
+  "timezone": "Africa/Douala",
+  "calling_code": "+237"
+ },
+ {
+  "name": "Canada",
+  "official_name": "Canada",
+  "iso2": "CA",
+  "iso3": "CAN",
+  "currency": "CAD",
+  "languages": [
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇨🇦",
+  "flag_url": "https://flagcdn.com/w320/ca.png",
+  "timezone": "America/St_Johns",
+  "calling_code": "+1"
+ },
+ {
+  "name": "Cape Verde",
+  "official_name": "Republic of Cabo Verde",
+  "iso2": "CV",
+  "iso3": "CPV",
+  "currency": "CVE",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇨🇻",
+  "flag_url": "https://flagcdn.com/w320/cv.png",
+  "timezone": "Atlantic/Cape_Verde",
+  "calling_code": "+238"
+ },
+ {
+  "name": "Caribbean Netherlands",
+  "official_name": "Bonaire, Sint Eustatius and Saba",
+  "iso2": "BQ",
+  "iso3": "BES",
+  "currency": "USD",
+  "languages": [
+   "Dutch",
+   "English",
+   "Papiamento"
+  ],
+  "flag_emoji": "",
+  "flag_url": "https://flagcdn.com/w320/bq.png",
+  "timezone": "America/Kralendijk",
+  "calling_code": "+599"
+ },
+ {
+  "name": "Cayman Islands",
+  "official_name": "Cayman Islands",
+  "iso2": "KY",
+  "iso3": "CYM",
+  "currency": "KYD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇰🇾",
+  "flag_url": "https://flagcdn.com/w320/ky.png",
+  "timezone": "America/Cayman",
+  "calling_code": "+1345"
+ },
+ {
+  "name": "Central African Republic",
+  "official_name": "Central African Republic",
+  "iso2": "CF",
+  "iso3": "CAF",
+  "currency": "XAF",
+  "languages": [
+   "French",
+   "Sango"
+  ],
+  "flag_emoji": "🇨🇫",
+  "flag_url": "https://flagcdn.com/w320/cf.png",
+  "timezone": "Africa/Bangui",
+  "calling_code": "+236"
+ },
+ {
+  "name": "Chad",
+  "official_name": "Republic of Chad",
+  "iso2": "TD",
+  "iso3": "TCD",
+  "currency": "XAF",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇹🇩",
+  "flag_url": "https://flagcdn.com/w320/td.png",
+  "timezone": "Africa/Ndjamena",
+  "calling_code": "+235"
+ },
+ {
+  "name": "Chile",
+  "official_name": "Republic of Chile",
+  "iso2": "CL",
+  "iso3": "CHL",
+  "currency": "CLP",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇱",
+  "flag_url": "https://flagcdn.com/w320/cl.png",
+  "timezone": "America/Santiago",
+  "calling_code": "+56"
+ },
+ {
+  "name": "China",
+  "official_name": "People's Republic of China",
+  "iso2": "CN",
+  "iso3": "CHN",
+  "currency": "CNY",
+  "languages": [
+   "Chinese"
+  ],
+  "flag_emoji": "🇨🇳",
+  "flag_url": "https://flagcdn.com/w320/cn.png",
+  "timezone": "Asia/Shanghai",
+  "calling_code": "+86"
+ },
+ {
+  "name": "Christmas Island",
+  "official_name": "Territory of Christmas Island",
+  "iso2": "CX",
+  "iso3": "CXR",
+  "currency": "AUD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇨🇽",
+  "flag_url": "https://flagcdn.com/w320/cx.png",
+  "timezone": "Indian/Christmas",
+  "calling_code": "+61"
+ },
+ {
+  "name": "Cocos (Keeling) Islands",
+  "official_name": "Territory of the Cocos (Keeling) Islands",
+  "iso2": "CC",
+  "iso3": "CCK",
+  "currency": "AUD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇨🇨",
+  "flag_url": "https://flagcdn.com/w320/cc.png",
+  "timezone": "Indian/Cocos",
+  "calling_code": "+61"
+ },
+ {
+  "name": "Colombia",
+  "official_name": "Republic of Colombia",
+  "iso2": "CO",
+  "iso3": "COL",
+  "currency": "COP",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇴",
+  "flag_url": "https://flagcdn.com/w320/co.png",
+  "timezone": "America/Bogota",
+  "calling_code": "+57"
+ },
+ {
+  "name": "Comoros",
+  "official_name": "Union of the Comoros",
+  "iso2": "KM",
+  "iso3": "COM",
+  "currency": "KMF",
+  "languages": [
+   "Arabic",
+   "Comorian",
+   "French"
+  ],
+  "flag_emoji": "🇰🇲",
+  "flag_url": "https://flagcdn.com/w320/km.png",
+  "timezone": "Indian/Comoro",
+  "calling_code": "+269"
+ },
+ {
+  "name": "Congo",
+  "official_name": "Republic of the Congo",
+  "iso2": "CG",
+  "iso3": "COG",
+  "currency": "XAF",
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala"
+  ],
+  "flag_emoji": "🇨🇬",
+  "flag_url": "https://flagcdn.com/w320/cg.png",
+  "timezone": "Africa/Brazzaville",
+  "calling_code": "+242"
+ },
+ {
+  "name": "Cook Islands",
+  "official_name": "Cook Islands",
+  "iso2": "CK",
+  "iso3": "COK",
+  "currency": "CKD",
+  "languages": [
+   "Cook Islands Māori",
+   "English"
+  ],
+  "flag_emoji": "🇨🇰",
+  "flag_url": "https://flagcdn.com/w320/ck.png",
+  "timezone": "Pacific/Rarotonga",
+  "calling_code": "+682"
+ },
+ {
+  "name": "Costa Rica",
+  "official_name": "Republic of Costa Rica",
+  "iso2": "CR",
+  "iso3": "CRI",
+  "currency": "CRC",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇷",
+  "flag_url": "https://flagcdn.com/w320/cr.png",
+  "timezone": "America/Costa_Rica",
+  "calling_code": "+506"
+ },
+ {
+  "name": "Croatia",
+  "official_name": "Republic of Croatia",
+  "iso2": "HR",
+  "iso3": "HRV",
+  "currency": "EUR",
+  "languages": [
+   "Croatian"
+  ],
+  "flag_emoji": "🇭🇷",
+  "flag_url": "https://flagcdn.com/w320/hr.png",
+  "timezone": "Europe/Zagreb",
+  "calling_code": "+385"
+ },
+ {
+  "name": "Cuba",
+  "official_name": "Republic of Cuba",
+  "iso2": "CU",
+  "iso3": "CUB",
+  "currency": "CUC",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇨🇺",
+  "flag_url": "https://flagcdn.com/w320/cu.png",
+  "timezone": "America/Havana",
+  "calling_code": "+53"
+ },
+ {
+  "name": "Curaçao",
+  "official_name": "Country of Curaçao",
+  "iso2": "CW",
+  "iso3": "CUW",
+  "currency": "ANG",
+  "languages": [
+   "Dutch",
+   "English",
+   "Papiamento"
+  ],
+  "flag_emoji": "🇨🇼",
+  "flag_url": "https://flagcdn.com/w320/cw.png",
+  "timezone": "America/Curacao",
+  "calling_code": "+599"
+ },
+ {
+  "name": "Cyprus",
+  "official_name": "Republic of Cyprus",
+  "iso2": "CY",
+  "iso3": "CYP",
+  "currency": "EUR",
+  "languages": [
+   "Greek",
+   "Turkish"
+  ],
+  "flag_emoji": "🇨🇾",
+  "flag_url": "https://flagcdn.com/w320/cy.png",
+  "timezone": "Asia/Nicosia",
+  "calling_code": "+357"
+ },
+ {
+  "name": "Czechia",
+  "official_name": "Czech Republic",
+  "iso2": "CZ",
+  "iso3": "CZE",
+  "currency": "CZK",
+  "languages": [
+   "Czech",
+   "Slovak"
+  ],
+  "flag_emoji": "🇨🇿",
+  "flag_url": "https://flagcdn.com/w320/cz.png",
+  "timezone": "Europe/Prague",
+  "calling_code": "+420"
+ },
+ {
+  "name": "DR Congo",
+  "official_name": "Democratic Republic of the Congo",
+  "iso2": "CD",
+  "iso3": "COD",
+  "currency": "CDF",
+  "languages": [
+   "French",
+   "Kikongo",
+   "Lingala",
+   "Swahili",
+   "Tshiluba"
+  ],
+  "flag_emoji": "🇨🇩",
+  "flag_url": "https://flagcdn.com/w320/cd.png",
+  "timezone": "Africa/Kinshasa",
+  "calling_code": "+243"
+ },
+ {
+  "name": "Denmark",
+  "official_name": "Kingdom of Denmark",
+  "iso2": "DK",
+  "iso3": "DNK",
+  "currency": "DKK",
+  "languages": [
+   "Danish"
+  ],
+  "flag_emoji": "🇩🇰",
+  "flag_url": "https://flagcdn.com/w320/dk.png",
+  "timezone": "Europe/Copenhagen",
+  "calling_code": "+45"
+ },
+ {
+  "name": "Djibouti",
+  "official_name": "Republic of Djibouti",
+  "iso2": "DJ",
+  "iso3": "DJI",
+  "currency": "DJF",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇩🇯",
+  "flag_url": "https://flagcdn.com/w320/dj.png",
+  "timezone": "Africa/Djibouti",
+  "calling_code": "+253"
+ },
+ {
+  "name": "Dominica",
+  "official_name": "Commonwealth of Dominica",
+  "iso2": "DM",
+  "iso3": "DMA",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇩🇲",
+  "flag_url": "https://flagcdn.com/w320/dm.png",
+  "timezone": "America/Dominica",
+  "calling_code": "+1767"
+ },
+ {
+  "name": "Dominican Republic",
+  "official_name": "Dominican Republic",
+  "iso2": "DO",
+  "iso3": "DOM",
+  "currency": "DOP",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇩🇴",
+  "flag_url": "https://flagcdn.com/w320/do.png",
+  "timezone": "America/Santo_Domingo",
+  "calling_code": "+1"
+ },
+ {
+  "name": "Ecuador",
+  "official_name": "Republic of Ecuador",
+  "iso2": "EC",
+  "iso3": "ECU",
+  "currency": "USD",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇪🇨",
+  "flag_url": "https://flagcdn.com/w320/ec.png",
+  "timezone": "America/Guayaquil",
+  "calling_code": "+593"
+ },
+ {
+  "name": "Egypt",
+  "official_name": "Arab Republic of Egypt",
+  "iso2": "EG",
+  "iso3": "EGY",
+  "currency": "EGP",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇪🇬",
+  "flag_url": "https://flagcdn.com/w320/eg.png",
+  "timezone": "Africa/Cairo",
+  "calling_code": "+20"
+ },
+ {
+  "name": "El Salvador",
+  "official_name": "Republic of El Salvador",
+  "iso2": "SV",
+  "iso3": "SLV",
+  "currency": "USD",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇸🇻",
+  "flag_url": "https://flagcdn.com/w320/sv.png",
+  "timezone": "America/El_Salvador",
+  "calling_code": "+503"
+ },
+ {
+  "name": "Equatorial Guinea",
+  "official_name": "Republic of Equatorial Guinea",
+  "iso2": "GQ",
+  "iso3": "GNQ",
+  "currency": "XAF",
+  "languages": [
+   "French",
+   "Portuguese",
+   "Spanish"
+  ],
+  "flag_emoji": "🇬🇶",
+  "flag_url": "https://flagcdn.com/w320/gq.png",
+  "timezone": "Africa/Malabo",
+  "calling_code": "+240"
+ },
+ {
+  "name": "Eritrea",
+  "official_name": "State of Eritrea",
+  "iso2": "ER",
+  "iso3": "ERI",
+  "currency": "ERN",
+  "languages": [
+   "Arabic",
+   "English",
+   "Tigrinya"
+  ],
+  "flag_emoji": "🇪🇷",
+  "flag_url": "https://flagcdn.com/w320/er.png",
+  "timezone": "Africa/Asmara",
+  "calling_code": "+291"
+ },
+ {
+  "name": "Estonia",
+  "official_name": "Republic of Estonia",
+  "iso2": "EE",
+  "iso3": "EST",
+  "currency": "EUR",
+  "languages": [
+   "Estonian"
+  ],
+  "flag_emoji": "🇪🇪",
+  "flag_url": "https://flagcdn.com/w320/ee.png",
+  "timezone": "Europe/Tallinn",
+  "calling_code": "+372"
+ },
+ {
+  "name": "Eswatini",
+  "official_name": "Kingdom of Eswatini",
+  "iso2": "SZ",
+  "iso3": "SWZ",
+  "currency": "SZL",
+  "languages": [
+   "English",
+   "Swazi"
+  ],
+  "flag_emoji": "🇸🇿",
+  "flag_url": "https://flagcdn.com/w320/sz.png",
+  "timezone": "Africa/Mbabane",
+  "calling_code": "+268"
+ },
+ {
+  "name": "Ethiopia",
+  "official_name": "Federal Democratic Republic of Ethiopia",
+  "iso2": "ET",
+  "iso3": "ETH",
+  "currency": "ETB",
+  "languages": [
+   "Amharic"
+  ],
+  "flag_emoji": "🇪🇹",
+  "flag_url": "https://flagcdn.com/w320/et.png",
+  "timezone": "Africa/Addis_Ababa",
+  "calling_code": "+251"
+ },
+ {
+  "name": "Falkland Islands",
+  "official_name": "Falkland Islands",
+  "iso2": "FK",
+  "iso3": "FLK",
+  "currency": "FKP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇫🇰",
+  "flag_url": "https://flagcdn.com/w320/fk.png",
+  "timezone": "Atlantic/Stanley",
+  "calling_code": "+500"
+ },
+ {
+  "name": "Faroe Islands",
+  "official_name": "Faroe Islands",
+  "iso2": "FO",
+  "iso3": "FRO",
+  "currency": "DKK",
+  "languages": [
+   "Danish",
+   "Faroese"
+  ],
+  "flag_emoji": "🇫🇴",
+  "flag_url": "https://flagcdn.com/w320/fo.png",
+  "timezone": "Atlantic/Faroe",
+  "calling_code": "+298"
+ },
+ {
+  "name": "Fiji",
+  "official_name": "Republic of Fiji",
+  "iso2": "FJ",
+  "iso3": "FJI",
+  "currency": "FJD",
+  "languages": [
+   "English",
+   "Fiji Hindi",
+   "Fijian"
+  ],
+  "flag_emoji": "🇫🇯",
+  "flag_url": "https://flagcdn.com/w320/fj.png",
+  "timezone": "Pacific/Fiji",
+  "calling_code": "+679"
+ },
+ {
+  "name": "Finland",
+  "official_name": "Republic of Finland",
+  "iso2": "FI",
+  "iso3": "FIN",
+  "currency": "EUR",
+  "languages": [
+   "Finnish",
+   "Swedish"
+  ],
+  "flag_emoji": "🇫🇮",
+  "flag_url": "https://flagcdn.com/w320/fi.png",
+  "timezone": "Europe/Helsinki",
+  "calling_code": "+358"
+ },
+ {
+  "name": "France",
+  "official_name": "French Republic",
+  "iso2": "FR",
+  "iso3": "FRA",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇫🇷",
+  "flag_url": "https://flagcdn.com/w320/fr.png",
+  "timezone": "Europe/Paris",
+  "calling_code": "+33"
+ },
+ {
+  "name": "French Guiana",
+  "official_name": "Guiana",
+  "iso2": "GF",
+  "iso3": "GUF",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇬🇫",
+  "flag_url": "https://flagcdn.com/w320/gf.png",
+  "timezone": "America/Cayenne",
+  "calling_code": "+594"
+ },
+ {
+  "name": "French Polynesia",
+  "official_name": "French Polynesia",
+  "iso2": "PF",
+  "iso3": "PYF",
+  "currency": "XPF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇵🇫",
+  "flag_url": "https://flagcdn.com/w320/pf.png",
+  "timezone": "Pacific/Tahiti",
+  "calling_code": "+689"
+ },
+ {
+  "name": "French Southern and Antarctic Lands",
+  "official_name": "Territory of the French Southern and Antarctic Lands",
+  "iso2": "TF",
+  "iso3": "ATF",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇹🇫",
+  "flag_url": "https://flagcdn.com/w320/tf.png",
+  "timezone": "Indian/Kerguelen",
+  "calling_code": "+262"
+ },
+ {
+  "name": "Gabon",
+  "official_name": "Gabonese Republic",
+  "iso2": "GA",
+  "iso3": "GAB",
+  "currency": "XAF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇬🇦",
+  "flag_url": "https://flagcdn.com/w320/ga.png",
+  "timezone": "Africa/Libreville",
+  "calling_code": "+241"
+ },
+ {
+  "name": "Gambia",
+  "official_name": "Republic of the Gambia",
+  "iso2": "GM",
+  "iso3": "GMB",
+  "currency": "GMD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇲",
+  "flag_url": "https://flagcdn.com/w320/gm.png",
+  "timezone": "Africa/Banjul",
+  "calling_code": "+220"
+ },
+ {
+  "name": "Georgia",
+  "official_name": "Georgia",
+  "iso2": "GE",
+  "iso3": "GEO",
+  "currency": "GEL",
+  "languages": [
+   "Georgian"
+  ],
+  "flag_emoji": "🇬🇪",
+  "flag_url": "https://flagcdn.com/w320/ge.png",
+  "timezone": "Asia/Tbilisi",
+  "calling_code": "+995"
+ },
+ {
+  "name": "Germany",
+  "official_name": "Federal Republic of Germany",
+  "iso2": "DE",
+  "iso3": "DEU",
+  "currency": "EUR",
+  "languages": [
+   "German"
+  ],
+  "flag_emoji": "🇩🇪",
+  "flag_url": "https://flagcdn.com/w320/de.png",
+  "timezone": "Europe/Berlin",
+  "calling_code": "+49"
+ },
+ {
+  "name": "Ghana",
+  "official_name": "Republic of Ghana",
+  "iso2": "GH",
+  "iso3": "GHA",
+  "currency": "GHS",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇭",
+  "flag_url": "https://flagcdn.com/w320/gh.png",
+  "timezone": "Africa/Accra",
+  "calling_code": "+233"
+ },
+ {
+  "name": "Gibraltar",
+  "official_name": "Gibraltar",
+  "iso2": "GI",
+  "iso3": "GIB",
+  "currency": "GIP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇮",
+  "flag_url": "https://flagcdn.com/w320/gi.png",
+  "timezone": "Europe/Gibraltar",
+  "calling_code": "+350"
+ },
+ {
+  "name": "Greece",
+  "official_name": "Hellenic Republic",
+  "iso2": "GR",
+  "iso3": "GRC",
+  "currency": "EUR",
+  "languages": [
+   "Greek"
+  ],
+  "flag_emoji": "🇬🇷",
+  "flag_url": "https://flagcdn.com/w320/gr.png",
+  "timezone": "Europe/Athens",
+  "calling_code": "+30"
+ },
+ {
+  "name": "Greenland",
+  "official_name": "Greenland",
+  "iso2": "GL",
+  "iso3": "GRL",
+  "currency": "DKK",
+  "languages": [
+   "Greenlandic"
+  ],
+  "flag_emoji": "🇬🇱",
+  "flag_url": "https://flagcdn.com/w320/gl.png",
+  "timezone": "America/Nuuk",
+  "calling_code": "+299"
+ },
+ {
+  "name": "Grenada",
+  "official_name": "Grenada",
+  "iso2": "GD",
+  "iso3": "GRD",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇩",
+  "flag_url": "https://flagcdn.com/w320/gd.png",
+  "timezone": "America/Grenada",
+  "calling_code": "+1473"
+ },
+ {
+  "name": "Guadeloupe",
+  "official_name": "Guadeloupe",
+  "iso2": "GP",
+  "iso3": "GLP",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇬🇵",
+  "flag_url": "https://flagcdn.com/w320/gp.png",
+  "timezone": "America/Guadeloupe",
+  "calling_code": "+590"
+ },
+ {
+  "name": "Guam",
+  "official_name": "Guam",
+  "iso2": "GU",
+  "iso3": "GUM",
+  "currency": "USD",
+  "languages": [
+   "Chamorro",
+   "English",
+   "Spanish"
+  ],
+  "flag_emoji": "🇬🇺",
+  "flag_url": "https://flagcdn.com/w320/gu.png",
+  "timezone": "Pacific/Guam",
+  "calling_code": "+1671"
+ },
+ {
+  "name": "Guatemala",
+  "official_name": "Republic of Guatemala",
+  "iso2": "GT",
+  "iso3": "GTM",
+  "currency": "GTQ",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇬🇹",
+  "flag_url": "https://flagcdn.com/w320/gt.png",
+  "timezone": "America/Guatemala",
+  "calling_code": "+502"
+ },
+ {
+  "name": "Guernsey",
+  "official_name": "Bailiwick of Guernsey",
+  "iso2": "GG",
+  "iso3": "GGY",
+  "currency": "GBP",
+  "languages": [
+   "English",
+   "French",
+   "Guernésiais"
+  ],
+  "flag_emoji": "🇬🇬",
+  "flag_url": "https://flagcdn.com/w320/gg.png",
+  "timezone": "Europe/Guernsey",
+  "calling_code": "+44"
+ },
+ {
+  "name": "Guinea",
+  "official_name": "Republic of Guinea",
+  "iso2": "GN",
+  "iso3": "GIN",
+  "currency": "GNF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇬🇳",
+  "flag_url": "https://flagcdn.com/w320/gn.png",
+  "timezone": "Africa/Conakry",
+  "calling_code": "+224"
+ },
+ {
+  "name": "Guinea-Bissau",
+  "official_name": "Republic of Guinea-Bissau",
+  "iso2": "GW",
+  "iso3": "GNB",
+  "currency": "XOF",
+  "languages": [
+   "Portuguese",
+   "Upper Guinea Creole"
+  ],
+  "flag_emoji": "🇬🇼",
+  "flag_url": "https://flagcdn.com/w320/gw.png",
+  "timezone": "Africa/Bissau",
+  "calling_code": "+245"
+ },
+ {
+  "name": "Guyana",
+  "official_name": "Co-operative Republic of Guyana",
+  "iso2": "GY",
+  "iso3": "GUY",
+  "currency": "GYD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇾",
+  "flag_url": "https://flagcdn.com/w320/gy.png",
+  "timezone": "America/Guyana",
+  "calling_code": "+592"
+ },
+ {
+  "name": "Haiti",
+  "official_name": "Republic of Haiti",
+  "iso2": "HT",
+  "iso3": "HTI",
+  "currency": "HTG",
+  "languages": [
+   "French",
+   "Haitian Creole"
+  ],
+  "flag_emoji": "🇭🇹",
+  "flag_url": "https://flagcdn.com/w320/ht.png",
+  "timezone": "America/Port-au-Prince",
+  "calling_code": "+509"
+ },
+ {
+  "name": "Heard Island and McDonald Islands",
+  "official_name": "Heard Island and McDonald Islands",
+  "iso2": "HM",
+  "iso3": "HMD",
+  "currency": null,
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇭🇲",
+  "flag_url": "https://flagcdn.com/w320/hm.png",
+  "timezone": null,
+  "calling_code": null
+ },
+ {
+  "name": "Honduras",
+  "official_name": "Republic of Honduras",
+  "iso2": "HN",
+  "iso3": "HND",
+  "currency": "HNL",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇭🇳",
+  "flag_url": "https://flagcdn.com/w320/hn.png",
+  "timezone": "America/Tegucigalpa",
+  "calling_code": "+504"
+ },
+ {
+  "name": "Hong Kong",
+  "official_name": "Hong Kong Special Administrative Region of the People's Republic of China",
+  "iso2": "HK",
+  "iso3": "HKG",
+  "currency": "HKD",
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "flag_emoji": "🇭🇰",
+  "flag_url": "https://flagcdn.com/w320/hk.png",
+  "timezone": "Asia/Hong_Kong",
+  "calling_code": "+852"
+ },
+ {
+  "name": "Hungary",
+  "official_name": "Hungary",
+  "iso2": "HU",
+  "iso3": "HUN",
+  "currency": "HUF",
+  "languages": [
+   "Hungarian"
+  ],
+  "flag_emoji": "🇭🇺",
+  "flag_url": "https://flagcdn.com/w320/hu.png",
+  "timezone": "Europe/Budapest",
+  "calling_code": "+36"
+ },
+ {
+  "name": "Iceland",
+  "official_name": "Iceland",
+  "iso2": "IS",
+  "iso3": "ISL",
+  "currency": "ISK",
+  "languages": [
+   "Icelandic"
+  ],
+  "flag_emoji": "🇮🇸",
+  "flag_url": "https://flagcdn.com/w320/is.png",
+  "timezone": "Atlantic/Reykjavik",
+  "calling_code": "+354"
+ },
+ {
+  "name": "India",
+  "official_name": "Republic of India",
+  "iso2": "IN",
+  "iso3": "IND",
+  "currency": "INR",
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil"
+  ],
+  "flag_emoji": "🇮🇳",
+  "flag_url": "https://flagcdn.com/w320/in.png",
+  "timezone": "Asia/Kolkata",
+  "calling_code": "+91"
+ },
+ {
+  "name": "Indonesia",
+  "official_name": "Republic of Indonesia",
+  "iso2": "ID",
+  "iso3": "IDN",
+  "currency": "IDR",
+  "languages": [
+   "Indonesian"
+  ],
+  "flag_emoji": "🇮🇩",
+  "flag_url": "https://flagcdn.com/w320/id.png",
+  "timezone": "Asia/Jakarta",
+  "calling_code": "+62"
+ },
+ {
+  "name": "Iran",
+  "official_name": "Islamic Republic of Iran",
+  "iso2": "IR",
+  "iso3": "IRN",
+  "currency": "IRR",
+  "languages": [
+   "Persian (Farsi)"
+  ],
+  "flag_emoji": "🇮🇷",
+  "flag_url": "https://flagcdn.com/w320/ir.png",
+  "timezone": "Asia/Tehran",
+  "calling_code": "+98"
+ },
+ {
+  "name": "Iraq",
+  "official_name": "Republic of Iraq",
+  "iso2": "IQ",
+  "iso3": "IRQ",
+  "currency": "IQD",
+  "languages": [
+   "Arabic",
+   "Aramaic",
+   "Sorani"
+  ],
+  "flag_emoji": "🇮🇶",
+  "flag_url": "https://flagcdn.com/w320/iq.png",
+  "timezone": "Asia/Baghdad",
+  "calling_code": "+964"
+ },
+ {
+  "name": "Ireland",
+  "official_name": "Republic of Ireland",
+  "iso2": "IE",
+  "iso3": "IRL",
+  "currency": "EUR",
+  "languages": [
+   "English",
+   "Irish"
+  ],
+  "flag_emoji": "🇮🇪",
+  "flag_url": "https://flagcdn.com/w320/ie.png",
+  "timezone": "Europe/Dublin",
+  "calling_code": "+353"
+ },
+ {
+  "name": "Isle of Man",
+  "official_name": "Isle of Man",
+  "iso2": "IM",
+  "iso3": "IMN",
+  "currency": "GBP",
+  "languages": [
+   "English",
+   "Manx"
+  ],
+  "flag_emoji": "🇮🇲",
+  "flag_url": "https://flagcdn.com/w320/im.png",
+  "timezone": "Europe/Isle_of_Man",
+  "calling_code": "+44"
+ },
+ {
+  "name": "Israel",
+  "official_name": "State of Israel",
+  "iso2": "IL",
+  "iso3": "ISR",
+  "currency": "ILS",
+  "languages": [
+   "Arabic",
+   "Hebrew"
+  ],
+  "flag_emoji": "🇮🇱",
+  "flag_url": "https://flagcdn.com/w320/il.png",
+  "timezone": "Asia/Jerusalem",
+  "calling_code": "+972"
+ },
+ {
+  "name": "Italy",
+  "official_name": "Italian Republic",
+  "iso2": "IT",
+  "iso3": "ITA",
+  "currency": "EUR",
+  "languages": [
+   "Italian"
+  ],
+  "flag_emoji": "🇮🇹",
+  "flag_url": "https://flagcdn.com/w320/it.png",
+  "timezone": "Europe/Rome",
+  "calling_code": "+39"
+ },
+ {
+  "name": "Ivory Coast",
+  "official_name": "Republic of Côte d'Ivoire",
+  "iso2": "CI",
+  "iso3": "CIV",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇨🇮",
+  "flag_url": "https://flagcdn.com/w320/ci.png",
+  "timezone": "Africa/Abidjan",
+  "calling_code": "+225"
+ },
+ {
+  "name": "Jamaica",
+  "official_name": "Jamaica",
+  "iso2": "JM",
+  "iso3": "JAM",
+  "currency": "JMD",
+  "languages": [
+   "English",
+   "Jamaican Patois"
+  ],
+  "flag_emoji": "🇯🇲",
+  "flag_url": "https://flagcdn.com/w320/jm.png",
+  "timezone": "America/Jamaica",
+  "calling_code": "+1876"
+ },
+ {
+  "name": "Japan",
+  "official_name": "Japan",
+  "iso2": "JP",
+  "iso3": "JPN",
+  "currency": "JPY",
+  "languages": [
+   "Japanese"
+  ],
+  "flag_emoji": "🇯🇵",
+  "flag_url": "https://flagcdn.com/w320/jp.png",
+  "timezone": "Asia/Tokyo",
+  "calling_code": "+81"
+ },
+ {
+  "name": "Jersey",
+  "official_name": "Bailiwick of Jersey",
+  "iso2": "JE",
+  "iso3": "JEY",
+  "currency": "GBP",
+  "languages": [
+   "English",
+   "French",
+   "Jèrriais"
+  ],
+  "flag_emoji": "🇯🇪",
+  "flag_url": "https://flagcdn.com/w320/je.png",
+  "timezone": "Europe/Jersey",
+  "calling_code": "+44"
+ },
+ {
+  "name": "Jordan",
+  "official_name": "Hashemite Kingdom of Jordan",
+  "iso2": "JO",
+  "iso3": "JOR",
+  "currency": "JOD",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇯🇴",
+  "flag_url": "https://flagcdn.com/w320/jo.png",
+  "timezone": "Asia/Amman",
+  "calling_code": "+962"
+ },
+ {
+  "name": "Kazakhstan",
+  "official_name": "Republic of Kazakhstan",
+  "iso2": "KZ",
+  "iso3": "KAZ",
+  "currency": "KZT",
+  "languages": [
+   "Kazakh",
+   "Russian"
+  ],
+  "flag_emoji": "🇰🇿",
+  "flag_url": "https://flagcdn.com/w320/kz.png",
+  "timezone": "Asia/Almaty",
+  "calling_code": "+7"
+ },
+ {
+  "name": "Kenya",
+  "official_name": "Republic of Kenya",
+  "iso2": "KE",
+  "iso3": "KEN",
+  "currency": "KES",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "flag_emoji": "🇰🇪",
+  "flag_url": "https://flagcdn.com/w320/ke.png",
+  "timezone": "Africa/Nairobi",
+  "calling_code": "+254"
+ },
+ {
+  "name": "Kiribati",
+  "official_name": "Independent and Sovereign Republic of Kiribati",
+  "iso2": "KI",
+  "iso3": "KIR",
+  "currency": "AUD",
+  "languages": [
+   "English",
+   "Gilbertese"
+  ],
+  "flag_emoji": "🇰🇮",
+  "flag_url": "https://flagcdn.com/w320/ki.png",
+  "timezone": "Pacific/Tarawa",
+  "calling_code": "+686"
+ },
+ {
+  "name": "Kosovo",
+  "official_name": "Republic of Kosovo",
+  "iso2": "XK",
+  "iso3": "UNK",
+  "currency": "EUR",
+  "languages": [
+   "Albanian",
+   "Serbian"
+  ],
+  "flag_emoji": "🇽🇰",
+  "flag_url": "https://flagcdn.com/w320/xk.png",
+  "timezone": null,
+  "calling_code": "+383"
+ },
+ {
+  "name": "Kuwait",
+  "official_name": "State of Kuwait",
+  "iso2": "KW",
+  "iso3": "KWT",
+  "currency": "KWD",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇰🇼",
+  "flag_url": "https://flagcdn.com/w320/kw.png",
+  "timezone": "Asia/Kuwait",
+  "calling_code": "+965"
+ },
+ {
+  "name": "Kyrgyzstan",
+  "official_name": "Kyrgyz Republic",
+  "iso2": "KG",
+  "iso3": "KGZ",
+  "currency": "KGS",
+  "languages": [
+   "Kyrgyz",
+   "Russian"
+  ],
+  "flag_emoji": "🇰🇬",
+  "flag_url": "https://flagcdn.com/w320/kg.png",
+  "timezone": "Asia/Bishkek",
+  "calling_code": "+996"
+ },
+ {
+  "name": "Laos",
+  "official_name": "Lao People's Democratic Republic",
+  "iso2": "LA",
+  "iso3": "LAO",
+  "currency": "LAK",
+  "languages": [
+   "Lao"
+  ],
+  "flag_emoji": "🇱🇦",
+  "flag_url": "https://flagcdn.com/w320/la.png",
+  "timezone": "Asia/Vientiane",
+  "calling_code": "+856"
+ },
+ {
+  "name": "Latvia",
+  "official_name": "Republic of Latvia",
+  "iso2": "LV",
+  "iso3": "LVA",
+  "currency": "EUR",
+  "languages": [
+   "Latvian"
+  ],
+  "flag_emoji": "🇱🇻",
+  "flag_url": "https://flagcdn.com/w320/lv.png",
+  "timezone": "Europe/Riga",
+  "calling_code": "+371"
+ },
+ {
+  "name": "Lebanon",
+  "official_name": "Lebanese Republic",
+  "iso2": "LB",
+  "iso3": "LBN",
+  "currency": "LBP",
+  "languages": [
+   "Arabic",
+   "French"
+  ],
+  "flag_emoji": "🇱🇧",
+  "flag_url": "https://flagcdn.com/w320/lb.png",
+  "timezone": "Asia/Beirut",
+  "calling_code": "+961"
+ },
+ {
+  "name": "Lesotho",
+  "official_name": "Kingdom of Lesotho",
+  "iso2": "LS",
+  "iso3": "LSO",
+  "currency": "LSL",
+  "languages": [
+   "English",
+   "Sotho"
+  ],
+  "flag_emoji": "🇱🇸",
+  "flag_url": "https://flagcdn.com/w320/ls.png",
+  "timezone": "Africa/Maseru",
+  "calling_code": "+266"
+ },
+ {
+  "name": "Liberia",
+  "official_name": "Republic of Liberia",
+  "iso2": "LR",
+  "iso3": "LBR",
+  "currency": "LRD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇱🇷",
+  "flag_url": "https://flagcdn.com/w320/lr.png",
+  "timezone": "Africa/Monrovia",
+  "calling_code": "+231"
+ },
+ {
+  "name": "Libya",
+  "official_name": "State of Libya",
+  "iso2": "LY",
+  "iso3": "LBY",
+  "currency": "LYD",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇱🇾",
+  "flag_url": "https://flagcdn.com/w320/ly.png",
+  "timezone": "Africa/Tripoli",
+  "calling_code": "+218"
+ },
+ {
+  "name": "Liechtenstein",
+  "official_name": "Principality of Liechtenstein",
+  "iso2": "LI",
+  "iso3": "LIE",
+  "currency": "CHF",
+  "languages": [
+   "German"
+  ],
+  "flag_emoji": "🇱🇮",
+  "flag_url": "https://flagcdn.com/w320/li.png",
+  "timezone": "Europe/Vaduz",
+  "calling_code": "+423"
+ },
+ {
+  "name": "Lithuania",
+  "official_name": "Republic of Lithuania",
+  "iso2": "LT",
+  "iso3": "LTU",
+  "currency": "EUR",
+  "languages": [
+   "Lithuanian"
+  ],
+  "flag_emoji": "🇱🇹",
+  "flag_url": "https://flagcdn.com/w320/lt.png",
+  "timezone": "Europe/Vilnius",
+  "calling_code": "+370"
+ },
+ {
+  "name": "Luxembourg",
+  "official_name": "Grand Duchy of Luxembourg",
+  "iso2": "LU",
+  "iso3": "LUX",
+  "currency": "EUR",
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "flag_emoji": "🇱🇺",
+  "flag_url": "https://flagcdn.com/w320/lu.png",
+  "timezone": "Europe/Luxembourg",
+  "calling_code": "+352"
+ },
+ {
+  "name": "Macau",
+  "official_name": "Macao Special Administrative Region of the People's Republic of China",
+  "iso2": "MO",
+  "iso3": "MAC",
+  "currency": "MOP",
+  "languages": [
+   "Chinese",
+   "Portuguese"
+  ],
+  "flag_emoji": "🇲🇴",
+  "flag_url": "https://flagcdn.com/w320/mo.png",
+  "timezone": "Asia/Macau",
+  "calling_code": "+853"
+ },
+ {
+  "name": "Madagascar",
+  "official_name": "Republic of Madagascar",
+  "iso2": "MG",
+  "iso3": "MDG",
+  "currency": "MGA",
+  "languages": [
+   "French",
+   "Malagasy"
+  ],
+  "flag_emoji": "🇲🇬",
+  "flag_url": "https://flagcdn.com/w320/mg.png",
+  "timezone": "Indian/Antananarivo",
+  "calling_code": "+261"
+ },
+ {
+  "name": "Malawi",
+  "official_name": "Republic of Malawi",
+  "iso2": "MW",
+  "iso3": "MWI",
+  "currency": "MWK",
+  "languages": [
+   "Chewa",
+   "English"
+  ],
+  "flag_emoji": "🇲🇼",
+  "flag_url": "https://flagcdn.com/w320/mw.png",
+  "timezone": "Africa/Blantyre",
+  "calling_code": "+265"
+ },
+ {
+  "name": "Malaysia",
+  "official_name": "Malaysia",
+  "iso2": "MY",
+  "iso3": "MYS",
+  "currency": "MYR",
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "flag_emoji": "🇲🇾",
+  "flag_url": "https://flagcdn.com/w320/my.png",
+  "timezone": "Asia/Kuala_Lumpur",
+  "calling_code": "+60"
+ },
+ {
+  "name": "Maldives",
+  "official_name": "Republic of the Maldives",
+  "iso2": "MV",
+  "iso3": "MDV",
+  "currency": "MVR",
+  "languages": [
+   "Maldivian"
+  ],
+  "flag_emoji": "🇲🇻",
+  "flag_url": "https://flagcdn.com/w320/mv.png",
+  "timezone": "Indian/Maldives",
+  "calling_code": "+960"
+ },
+ {
+  "name": "Mali",
+  "official_name": "Republic of Mali",
+  "iso2": "ML",
+  "iso3": "MLI",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇲🇱",
+  "flag_url": "https://flagcdn.com/w320/ml.png",
+  "timezone": "Africa/Bamako",
+  "calling_code": "+223"
+ },
+ {
+  "name": "Malta",
+  "official_name": "Republic of Malta",
+  "iso2": "MT",
+  "iso3": "MLT",
+  "currency": "EUR",
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "flag_emoji": "🇲🇹",
+  "flag_url": "https://flagcdn.com/w320/mt.png",
+  "timezone": "Europe/Malta",
+  "calling_code": "+356"
+ },
+ {
+  "name": "Marshall Islands",
+  "official_name": "Republic of the Marshall Islands",
+  "iso2": "MH",
+  "iso3": "MHL",
+  "currency": "USD",
+  "languages": [
+   "English",
+   "Marshallese"
+  ],
+  "flag_emoji": "🇲🇭",
+  "flag_url": "https://flagcdn.com/w320/mh.png",
+  "timezone": "Pacific/Majuro",
+  "calling_code": "+692"
+ },
+ {
+  "name": "Martinique",
+  "official_name": "Martinique",
+  "iso2": "MQ",
+  "iso3": "MTQ",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇲🇶",
+  "flag_url": "https://flagcdn.com/w320/mq.png",
+  "timezone": "America/Martinique",
+  "calling_code": "+596"
+ },
+ {
+  "name": "Mauritania",
+  "official_name": "Islamic Republic of Mauritania",
+  "iso2": "MR",
+  "iso3": "MRT",
+  "currency": "MRU",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇲🇷",
+  "flag_url": "https://flagcdn.com/w320/mr.png",
+  "timezone": "Africa/Nouakchott",
+  "calling_code": "+222"
+ },
+ {
+  "name": "Mauritius",
+  "official_name": "Republic of Mauritius",
+  "iso2": "MU",
+  "iso3": "MUS",
+  "currency": "MUR",
+  "languages": [
+   "English",
+   "French",
+   "Mauritian Creole"
+  ],
+  "flag_emoji": "🇲🇺",
+  "flag_url": "https://flagcdn.com/w320/mu.png",
+  "timezone": "Indian/Mauritius",
+  "calling_code": "+230"
+ },
+ {
+  "name": "Mayotte",
+  "official_name": "Department of Mayotte",
+  "iso2": "YT",
+  "iso3": "MYT",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇾🇹",
+  "flag_url": "https://flagcdn.com/w320/yt.png",
+  "timezone": "Indian/Mayotte",
+  "calling_code": "+262"
+ },
+ {
+  "name": "Mexico",
+  "official_name": "United Mexican States",
+  "iso2": "MX",
+  "iso3": "MEX",
+  "currency": "MXN",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇲🇽",
+  "flag_url": "https://flagcdn.com/w320/mx.png",
+  "timezone": "America/Mexico_City",
+  "calling_code": "+52"
+ },
+ {
+  "name": "Micronesia",
+  "official_name": "Federated States of Micronesia",
+  "iso2": "FM",
+  "iso3": "FSM",
+  "currency": null,
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇫🇲",
+  "flag_url": "https://flagcdn.com/w320/fm.png",
+  "timezone": "Pacific/Chuuk",
+  "calling_code": "+691"
+ },
+ {
+  "name": "Moldova",
+  "official_name": "Republic of Moldova",
+  "iso2": "MD",
+  "iso3": "MDA",
+  "currency": "MDL",
+  "languages": [
+   "Moldavian"
+  ],
+  "flag_emoji": "🇲🇩",
+  "flag_url": "https://flagcdn.com/w320/md.png",
+  "timezone": "Europe/Chisinau",
+  "calling_code": "+373"
+ },
+ {
+  "name": "Monaco",
+  "official_name": "Principality of Monaco",
+  "iso2": "MC",
+  "iso3": "MCO",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇲🇨",
+  "flag_url": "https://flagcdn.com/w320/mc.png",
+  "timezone": "Europe/Monaco",
+  "calling_code": "+377"
+ },
+ {
+  "name": "Mongolia",
+  "official_name": "Mongolia",
+  "iso2": "MN",
+  "iso3": "MNG",
+  "currency": "MNT",
+  "languages": [
+   "Mongolian"
+  ],
+  "flag_emoji": "🇲🇳",
+  "flag_url": "https://flagcdn.com/w320/mn.png",
+  "timezone": "Asia/Ulaanbaatar",
+  "calling_code": "+976"
+ },
+ {
+  "name": "Montenegro",
+  "official_name": "Montenegro",
+  "iso2": "ME",
+  "iso3": "MNE",
+  "currency": "EUR",
+  "languages": [
+   "Montenegrin"
+  ],
+  "flag_emoji": "🇲🇪",
+  "flag_url": "https://flagcdn.com/w320/me.png",
+  "timezone": "Europe/Podgorica",
+  "calling_code": "+382"
+ },
+ {
+  "name": "Montserrat",
+  "official_name": "Montserrat",
+  "iso2": "MS",
+  "iso3": "MSR",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇲🇸",
+  "flag_url": "https://flagcdn.com/w320/ms.png",
+  "timezone": "America/Montserrat",
+  "calling_code": "+1664"
+ },
+ {
+  "name": "Morocco",
+  "official_name": "Kingdom of Morocco",
+  "iso2": "MA",
+  "iso3": "MAR",
+  "currency": "MAD",
+  "languages": [
+   "Arabic",
+   "Berber"
+  ],
+  "flag_emoji": "🇲🇦",
+  "flag_url": "https://flagcdn.com/w320/ma.png",
+  "timezone": "Africa/Casablanca",
+  "calling_code": "+212"
+ },
+ {
+  "name": "Mozambique",
+  "official_name": "Republic of Mozambique",
+  "iso2": "MZ",
+  "iso3": "MOZ",
+  "currency": "MZN",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇲🇿",
+  "flag_url": "https://flagcdn.com/w320/mz.png",
+  "timezone": "Africa/Maputo",
+  "calling_code": "+258"
+ },
+ {
+  "name": "Myanmar",
+  "official_name": "Republic of the Union of Myanmar",
+  "iso2": "MM",
+  "iso3": "MMR",
+  "currency": "MMK",
+  "languages": [
+   "Burmese"
+  ],
+  "flag_emoji": "🇲🇲",
+  "flag_url": "https://flagcdn.com/w320/mm.png",
+  "timezone": "Asia/Yangon",
+  "calling_code": "+95"
+ },
+ {
+  "name": "Namibia",
+  "official_name": "Republic of Namibia",
+  "iso2": "NA",
+  "iso3": "NAM",
+  "currency": "NAD",
+  "languages": [
+   "Afrikaans",
+   "English",
+   "German",
+   "Herero",
+   "Khoekhoe",
+   "Kwangali",
+   "Lozi",
+   "Ndonga",
+   "Tswana"
+  ],
+  "flag_emoji": "🇳🇦",
+  "flag_url": "https://flagcdn.com/w320/na.png",
+  "timezone": "Africa/Windhoek",
+  "calling_code": "+264"
+ },
+ {
+  "name": "Nauru",
+  "official_name": "Republic of Nauru",
+  "iso2": "NR",
+  "iso3": "NRU",
+  "currency": "AUD",
+  "languages": [
+   "English",
+   "Nauru"
+  ],
+  "flag_emoji": "🇳🇷",
+  "flag_url": "https://flagcdn.com/w320/nr.png",
+  "timezone": "Pacific/Nauru",
+  "calling_code": "+674"
+ },
+ {
+  "name": "Nepal",
+  "official_name": "Federal Democratic Republic of Nepal",
+  "iso2": "NP",
+  "iso3": "NPL",
+  "currency": "NPR",
+  "languages": [
+   "Nepali"
+  ],
+  "flag_emoji": "🇳🇵",
+  "flag_url": "https://flagcdn.com/w320/np.png",
+  "timezone": "Asia/Kathmandu",
+  "calling_code": "+977"
+ },
+ {
+  "name": "Netherlands",
+  "official_name": "Kingdom of the Netherlands",
+  "iso2": "NL",
+  "iso3": "NLD",
+  "currency": "EUR",
+  "languages": [
+   "Dutch"
+  ],
+  "flag_emoji": "🇳🇱",
+  "flag_url": "https://flagcdn.com/w320/nl.png",
+  "timezone": "Europe/Amsterdam",
+  "calling_code": "+31"
+ },
+ {
+  "name": "New Caledonia",
+  "official_name": "New Caledonia",
+  "iso2": "NC",
+  "iso3": "NCL",
+  "currency": "XPF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇳🇨",
+  "flag_url": "https://flagcdn.com/w320/nc.png",
+  "timezone": "Pacific/Noumea",
+  "calling_code": "+687"
+ },
+ {
+  "name": "New Zealand",
+  "official_name": "New Zealand",
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "currency": "NZD",
+  "languages": [
+   "English",
+   "Māori",
+   "New Zealand Sign Language"
+  ],
+  "flag_emoji": "🇳🇿",
+  "flag_url": "https://flagcdn.com/w320/nz.png",
+  "timezone": "Pacific/Auckland",
+  "calling_code": "+64"
+ },
+ {
+  "name": "Nicaragua",
+  "official_name": "Republic of Nicaragua",
+  "iso2": "NI",
+  "iso3": "NIC",
+  "currency": "NIO",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇳🇮",
+  "flag_url": "https://flagcdn.com/w320/ni.png",
+  "timezone": "America/Managua",
+  "calling_code": "+505"
+ },
+ {
+  "name": "Niger",
+  "official_name": "Republic of Niger",
+  "iso2": "NE",
+  "iso3": "NER",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇳🇪",
+  "flag_url": "https://flagcdn.com/w320/ne.png",
+  "timezone": "Africa/Niamey",
+  "calling_code": "+227"
+ },
+ {
+  "name": "Nigeria",
+  "official_name": "Federal Republic of Nigeria",
+  "iso2": "NG",
+  "iso3": "NGA",
+  "currency": "NGN",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇳🇬",
+  "flag_url": "https://flagcdn.com/w320/ng.png",
+  "timezone": "Africa/Lagos",
+  "calling_code": "+234"
+ },
+ {
+  "name": "Niue",
+  "official_name": "Niue",
+  "iso2": "NU",
+  "iso3": "NIU",
+  "currency": "NZD",
+  "languages": [
+   "English",
+   "Niuean"
+  ],
+  "flag_emoji": "🇳🇺",
+  "flag_url": "https://flagcdn.com/w320/nu.png",
+  "timezone": "Pacific/Niue",
+  "calling_code": "+683"
+ },
+ {
+  "name": "Norfolk Island",
+  "official_name": "Territory of Norfolk Island",
+  "iso2": "NF",
+  "iso3": "NFK",
+  "currency": "AUD",
+  "languages": [
+   "English",
+   "Norfuk"
+  ],
+  "flag_emoji": "🇳🇫",
+  "flag_url": "https://flagcdn.com/w320/nf.png",
+  "timezone": "Pacific/Norfolk",
+  "calling_code": "+672"
+ },
+ {
+  "name": "North Korea",
+  "official_name": "Democratic People's Republic of Korea",
+  "iso2": "KP",
+  "iso3": "PRK",
+  "currency": "KPW",
+  "languages": [
+   "Korean"
+  ],
+  "flag_emoji": "🇰🇵",
+  "flag_url": "https://flagcdn.com/w320/kp.png",
+  "timezone": "Asia/Pyongyang",
+  "calling_code": "+850"
+ },
+ {
+  "name": "North Macedonia",
+  "official_name": "Republic of North Macedonia",
+  "iso2": "MK",
+  "iso3": "MKD",
+  "currency": "MKD",
+  "languages": [
+   "Macedonian"
+  ],
+  "flag_emoji": "🇲🇰",
+  "flag_url": "https://flagcdn.com/w320/mk.png",
+  "timezone": "Europe/Skopje",
+  "calling_code": "+389"
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "official_name": "Commonwealth of the Northern Mariana Islands",
+  "iso2": "MP",
+  "iso3": "MNP",
+  "currency": "USD",
+  "languages": [
+   "Carolinian",
+   "Chamorro",
+   "English"
+  ],
+  "flag_emoji": "🇲🇵",
+  "flag_url": "https://flagcdn.com/w320/mp.png",
+  "timezone": "Pacific/Saipan",
+  "calling_code": "+1670"
+ },
+ {
+  "name": "Norway",
+  "official_name": "Kingdom of Norway",
+  "iso2": "NO",
+  "iso3": "NOR",
+  "currency": "NOK",
+  "languages": [
+   "Norwegian Bokmål",
+   "Norwegian Nynorsk",
+   "Sami"
+  ],
+  "flag_emoji": "🇳🇴",
+  "flag_url": "https://flagcdn.com/w320/no.png",
+  "timezone": "Europe/Oslo",
+  "calling_code": "+47"
+ },
+ {
+  "name": "Oman",
+  "official_name": "Sultanate of Oman",
+  "iso2": "OM",
+  "iso3": "OMN",
+  "currency": "OMR",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇴🇲",
+  "flag_url": "https://flagcdn.com/w320/om.png",
+  "timezone": "Asia/Muscat",
+  "calling_code": "+968"
+ },
+ {
+  "name": "Pakistan",
+  "official_name": "Islamic Republic of Pakistan",
+  "iso2": "PK",
+  "iso3": "PAK",
+  "currency": "PKR",
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "flag_emoji": "🇵🇰",
+  "flag_url": "https://flagcdn.com/w320/pk.png",
+  "timezone": "Asia/Karachi",
+  "calling_code": "+92"
+ },
+ {
+  "name": "Palau",
+  "official_name": "Republic of Palau",
+  "iso2": "PW",
+  "iso3": "PLW",
+  "currency": "USD",
+  "languages": [
+   "English",
+   "Palauan"
+  ],
+  "flag_emoji": "🇵🇼",
+  "flag_url": "https://flagcdn.com/w320/pw.png",
+  "timezone": "Pacific/Palau",
+  "calling_code": "+680"
+ },
+ {
+  "name": "Palestine",
+  "official_name": "State of Palestine",
+  "iso2": "PS",
+  "iso3": "PSE",
+  "currency": "EGP",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇵🇸",
+  "flag_url": "https://flagcdn.com/w320/ps.png",
+  "timezone": "Asia/Gaza",
+  "calling_code": "+970"
+ },
+ {
+  "name": "Panama",
+  "official_name": "Republic of Panama",
+  "iso2": "PA",
+  "iso3": "PAN",
+  "currency": "PAB",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇵🇦",
+  "flag_url": "https://flagcdn.com/w320/pa.png",
+  "timezone": "America/Panama",
+  "calling_code": "+507"
+ },
+ {
+  "name": "Papua New Guinea",
+  "official_name": "Independent State of Papua New Guinea",
+  "iso2": "PG",
+  "iso3": "PNG",
+  "currency": "PGK",
+  "languages": [
+   "English",
+   "Hiri Motu",
+   "Tok Pisin"
+  ],
+  "flag_emoji": "🇵🇬",
+  "flag_url": "https://flagcdn.com/w320/pg.png",
+  "timezone": "Pacific/Port_Moresby",
+  "calling_code": "+675"
+ },
+ {
+  "name": "Paraguay",
+  "official_name": "Republic of Paraguay",
+  "iso2": "PY",
+  "iso3": "PRY",
+  "currency": "PYG",
+  "languages": [
+   "Guaraní",
+   "Spanish"
+  ],
+  "flag_emoji": "🇵🇾",
+  "flag_url": "https://flagcdn.com/w320/py.png",
+  "timezone": "America/Asuncion",
+  "calling_code": "+595"
+ },
+ {
+  "name": "Peru",
+  "official_name": "Republic of Peru",
+  "iso2": "PE",
+  "iso3": "PER",
+  "currency": "PEN",
+  "languages": [
+   "Aymara",
+   "Quechua",
+   "Spanish"
+  ],
+  "flag_emoji": "🇵🇪",
+  "flag_url": "https://flagcdn.com/w320/pe.png",
+  "timezone": "America/Lima",
+  "calling_code": "+51"
+ },
+ {
+  "name": "Philippines",
+  "official_name": "Republic of the Philippines",
+  "iso2": "PH",
+  "iso3": "PHL",
+  "currency": "PHP",
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "flag_emoji": "🇵🇭",
+  "flag_url": "https://flagcdn.com/w320/ph.png",
+  "timezone": "Asia/Manila",
+  "calling_code": "+63"
+ },
+ {
+  "name": "Pitcairn Islands",
+  "official_name": "Pitcairn Group of Islands",
+  "iso2": "PN",
+  "iso3": "PCN",
+  "currency": "NZD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇵🇳",
+  "flag_url": "https://flagcdn.com/w320/pn.png",
+  "timezone": "Pacific/Pitcairn",
+  "calling_code": "+64"
+ },
+ {
+  "name": "Poland",
+  "official_name": "Republic of Poland",
+  "iso2": "PL",
+  "iso3": "POL",
+  "currency": "PLN",
+  "languages": [
+   "Polish"
+  ],
+  "flag_emoji": "🇵🇱",
+  "flag_url": "https://flagcdn.com/w320/pl.png",
+  "timezone": "Europe/Warsaw",
+  "calling_code": "+48"
+ },
+ {
+  "name": "Portugal",
+  "official_name": "Portuguese Republic",
+  "iso2": "PT",
+  "iso3": "PRT",
+  "currency": "EUR",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇵🇹",
+  "flag_url": "https://flagcdn.com/w320/pt.png",
+  "timezone": "Europe/Lisbon",
+  "calling_code": "+351"
+ },
+ {
+  "name": "Puerto Rico",
+  "official_name": "Commonwealth of Puerto Rico",
+  "iso2": "PR",
+  "iso3": "PRI",
+  "currency": "USD",
+  "languages": [
+   "English",
+   "Spanish"
+  ],
+  "flag_emoji": "🇵🇷",
+  "flag_url": "https://flagcdn.com/w320/pr.png",
+  "timezone": "America/Puerto_Rico",
+  "calling_code": "+1"
+ },
+ {
+  "name": "Qatar",
+  "official_name": "State of Qatar",
+  "iso2": "QA",
+  "iso3": "QAT",
+  "currency": "QAR",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇶🇦",
+  "flag_url": "https://flagcdn.com/w320/qa.png",
+  "timezone": "Asia/Qatar",
+  "calling_code": "+974"
+ },
+ {
+  "name": "Romania",
+  "official_name": "Romania",
+  "iso2": "RO",
+  "iso3": "ROU",
+  "currency": "RON",
+  "languages": [
+   "Romanian"
+  ],
+  "flag_emoji": "🇷🇴",
+  "flag_url": "https://flagcdn.com/w320/ro.png",
+  "timezone": "Europe/Bucharest",
+  "calling_code": "+40"
+ },
+ {
+  "name": "Russia",
+  "official_name": "Russian Federation",
+  "iso2": "RU",
+  "iso3": "RUS",
+  "currency": "RUB",
+  "languages": [
+   "Russian"
+  ],
+  "flag_emoji": "🇷🇺",
+  "flag_url": "https://flagcdn.com/w320/ru.png",
+  "timezone": "Europe/Kaliningrad",
+  "calling_code": "+7"
+ },
+ {
+  "name": "Rwanda",
+  "official_name": "Republic of Rwanda",
+  "iso2": "RW",
+  "iso3": "RWA",
+  "currency": "RWF",
+  "languages": [
+   "English",
+   "French",
+   "Kinyarwanda"
+  ],
+  "flag_emoji": "🇷🇼",
+  "flag_url": "https://flagcdn.com/w320/rw.png",
+  "timezone": "Africa/Kigali",
+  "calling_code": "+250"
+ },
+ {
+  "name": "Réunion",
+  "official_name": "Réunion Island",
+  "iso2": "RE",
+  "iso3": "REU",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇷🇪",
+  "flag_url": "https://flagcdn.com/w320/re.png",
+  "timezone": "Indian/Reunion",
+  "calling_code": "+262"
+ },
+ {
+  "name": "Saint Barthélemy",
+  "official_name": "Collectivity of Saint Barthélemy",
+  "iso2": "BL",
+  "iso3": "BLM",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇧🇱",
+  "flag_url": "https://flagcdn.com/w320/bl.png",
+  "timezone": "America/St_Barthelemy",
+  "calling_code": "+590"
+ },
+ {
+  "name": "Saint Helena, Ascension and Tristan da Cunha",
+  "official_name": "Saint Helena, Ascension and Tristan da Cunha",
+  "iso2": "SH",
+  "iso3": "SHN",
+  "currency": "GBP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇭",
+  "flag_url": "https://flagcdn.com/w320/sh.png",
+  "timezone": "Atlantic/St_Helena",
+  "calling_code": "+2"
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "official_name": "Federation of Saint Christopher and Nevis",
+  "iso2": "KN",
+  "iso3": "KNA",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇰🇳",
+  "flag_url": "https://flagcdn.com/w320/kn.png",
+  "timezone": "America/St_Kitts",
+  "calling_code": "+1869"
+ },
+ {
+  "name": "Saint Lucia",
+  "official_name": "Saint Lucia",
+  "iso2": "LC",
+  "iso3": "LCA",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇱🇨",
+  "flag_url": "https://flagcdn.com/w320/lc.png",
+  "timezone": "America/St_Lucia",
+  "calling_code": "+1758"
+ },
+ {
+  "name": "Saint Martin",
+  "official_name": "Saint Martin",
+  "iso2": "MF",
+  "iso3": "MAF",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇲🇫",
+  "flag_url": "https://flagcdn.com/w320/mf.png",
+  "timezone": "America/Marigot",
+  "calling_code": "+590"
+ },
+ {
+  "name": "Saint Pierre and Miquelon",
+  "official_name": "Saint Pierre and Miquelon",
+  "iso2": "PM",
+  "iso3": "SPM",
+  "currency": "EUR",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇵🇲",
+  "flag_url": "https://flagcdn.com/w320/pm.png",
+  "timezone": "America/Miquelon",
+  "calling_code": "+508"
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "official_name": "Saint Vincent and the Grenadines",
+  "iso2": "VC",
+  "iso3": "VCT",
+  "currency": "XCD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇻🇨",
+  "flag_url": "https://flagcdn.com/w320/vc.png",
+  "timezone": "America/St_Vincent",
+  "calling_code": "+1784"
+ },
+ {
+  "name": "Samoa",
+  "official_name": "Independent State of Samoa",
+  "iso2": "WS",
+  "iso3": "WSM",
+  "currency": "WST",
+  "languages": [
+   "English",
+   "Samoan"
+  ],
+  "flag_emoji": "🇼🇸",
+  "flag_url": "https://flagcdn.com/w320/ws.png",
+  "timezone": "Pacific/Apia",
+  "calling_code": "+685"
+ },
+ {
+  "name": "San Marino",
+  "official_name": "Most Serene Republic of San Marino",
+  "iso2": "SM",
+  "iso3": "SMR",
+  "currency": "EUR",
+  "languages": [
+   "Italian"
+  ],
+  "flag_emoji": "🇸🇲",
+  "flag_url": "https://flagcdn.com/w320/sm.png",
+  "timezone": "Europe/San_Marino",
+  "calling_code": "+378"
+ },
+ {
+  "name": "Saudi Arabia",
+  "official_name": "Kingdom of Saudi Arabia",
+  "iso2": "SA",
+  "iso3": "SAU",
+  "currency": "SAR",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇸🇦",
+  "flag_url": "https://flagcdn.com/w320/sa.png",
+  "timezone": "Asia/Riyadh",
+  "calling_code": "+966"
+ },
+ {
+  "name": "Senegal",
+  "official_name": "Republic of Senegal",
+  "iso2": "SN",
+  "iso3": "SEN",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇸🇳",
+  "flag_url": "https://flagcdn.com/w320/sn.png",
+  "timezone": "Africa/Dakar",
+  "calling_code": "+221"
+ },
+ {
+  "name": "Serbia",
+  "official_name": "Republic of Serbia",
+  "iso2": "RS",
+  "iso3": "SRB",
+  "currency": "RSD",
+  "languages": [
+   "Serbian"
+  ],
+  "flag_emoji": "🇷🇸",
+  "flag_url": "https://flagcdn.com/w320/rs.png",
+  "timezone": "Europe/Belgrade",
+  "calling_code": "+381"
+ },
+ {
+  "name": "Seychelles",
+  "official_name": "Republic of Seychelles",
+  "iso2": "SC",
+  "iso3": "SYC",
+  "currency": "SCR",
+  "languages": [
+   "English",
+   "French",
+   "Seychellois Creole"
+  ],
+  "flag_emoji": "🇸🇨",
+  "flag_url": "https://flagcdn.com/w320/sc.png",
+  "timezone": "Indian/Mahe",
+  "calling_code": "+248"
+ },
+ {
+  "name": "Sierra Leone",
+  "official_name": "Republic of Sierra Leone",
+  "iso2": "SL",
+  "iso3": "SLE",
+  "currency": "SLE",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇱",
+  "flag_url": "https://flagcdn.com/w320/sl.png",
+  "timezone": "Africa/Freetown",
+  "calling_code": "+232"
+ },
+ {
+  "name": "Singapore",
+  "official_name": "Republic of Singapore",
+  "iso2": "SG",
+  "iso3": "SGP",
+  "currency": "SGD",
+  "languages": [
+   "Chinese",
+   "English",
+   "Malay",
+   "Tamil"
+  ],
+  "flag_emoji": "🇸🇬",
+  "flag_url": "https://flagcdn.com/w320/sg.png",
+  "timezone": "Asia/Singapore",
+  "calling_code": "+65"
+ },
+ {
+  "name": "Sint Maarten",
+  "official_name": "Sint Maarten",
+  "iso2": "SX",
+  "iso3": "SXM",
+  "currency": "ANG",
+  "languages": [
+   "Dutch",
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇸🇽",
+  "flag_url": "https://flagcdn.com/w320/sx.png",
+  "timezone": "America/Lower_Princes",
+  "calling_code": "+1721"
+ },
+ {
+  "name": "Slovakia",
+  "official_name": "Slovak Republic",
+  "iso2": "SK",
+  "iso3": "SVK",
+  "currency": "EUR",
+  "languages": [
+   "Slovak"
+  ],
+  "flag_emoji": "🇸🇰",
+  "flag_url": "https://flagcdn.com/w320/sk.png",
+  "timezone": "Europe/Bratislava",
+  "calling_code": "+421"
+ },
+ {
+  "name": "Slovenia",
+  "official_name": "Republic of Slovenia",
+  "iso2": "SI",
+  "iso3": "SVN",
+  "currency": "EUR",
+  "languages": [
+   "Slovene"
+  ],
+  "flag_emoji": "🇸🇮",
+  "flag_url": "https://flagcdn.com/w320/si.png",
+  "timezone": "Europe/Ljubljana",
+  "calling_code": "+386"
+ },
+ {
+  "name": "Solomon Islands",
+  "official_name": "Solomon Islands",
+  "iso2": "SB",
+  "iso3": "SLB",
+  "currency": "SBD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇧",
+  "flag_url": "https://flagcdn.com/w320/sb.png",
+  "timezone": "Pacific/Guadalcanal",
+  "calling_code": "+677"
+ },
+ {
+  "name": "Somalia",
+  "official_name": "Federal Republic of Somalia",
+  "iso2": "SO",
+  "iso3": "SOM",
+  "currency": "SOS",
+  "languages": [
+   "Arabic",
+   "Somali"
+  ],
+  "flag_emoji": "🇸🇴",
+  "flag_url": "https://flagcdn.com/w320/so.png",
+  "timezone": "Africa/Mogadishu",
+  "calling_code": "+252"
+ },
+ {
+  "name": "South Africa",
+  "official_name": "Republic of South Africa",
+  "iso2": "ZA",
+  "iso3": "ZAF",
+  "currency": "ZAR",
+  "languages": [
+   "Afrikaans",
+   "English",
+   "Northern Sotho",
+   "Southern Ndebele",
+   "Southern Sotho",
+   "Swazi",
+   "Tsonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "flag_emoji": "🇿🇦",
+  "flag_url": "https://flagcdn.com/w320/za.png",
+  "timezone": "Africa/Johannesburg",
+  "calling_code": "+27"
+ },
+ {
+  "name": "South Georgia",
+  "official_name": "South Georgia and the South Sandwich Islands",
+  "iso2": "GS",
+  "iso3": "SGS",
+  "currency": "SHP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇸",
+  "flag_url": "https://flagcdn.com/w320/gs.png",
+  "timezone": "Atlantic/South_Georgia",
+  "calling_code": "+500"
+ },
+ {
+  "name": "South Korea",
+  "official_name": "Republic of Korea",
+  "iso2": "KR",
+  "iso3": "KOR",
+  "currency": "KRW",
+  "languages": [
+   "Korean"
+  ],
+  "flag_emoji": "🇰🇷",
+  "flag_url": "https://flagcdn.com/w320/kr.png",
+  "timezone": "Asia/Seoul",
+  "calling_code": "+82"
+ },
+ {
+  "name": "South Sudan",
+  "official_name": "Republic of South Sudan",
+  "iso2": "SS",
+  "iso3": "SSD",
+  "currency": "SSP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇸🇸",
+  "flag_url": "https://flagcdn.com/w320/ss.png",
+  "timezone": "Africa/Juba",
+  "calling_code": "+211"
+ },
+ {
+  "name": "Spain",
+  "official_name": "Kingdom of Spain",
+  "iso2": "ES",
+  "iso3": "ESP",
+  "currency": "EUR",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇪🇸",
+  "flag_url": "https://flagcdn.com/w320/es.png",
+  "timezone": "Europe/Madrid",
+  "calling_code": "+34"
+ },
+ {
+  "name": "Sri Lanka",
+  "official_name": "Democratic Socialist Republic of Sri Lanka",
+  "iso2": "LK",
+  "iso3": "LKA",
+  "currency": "LKR",
+  "languages": [
+   "Sinhala",
+   "Tamil"
+  ],
+  "flag_emoji": "🇱🇰",
+  "flag_url": "https://flagcdn.com/w320/lk.png",
+  "timezone": "Asia/Colombo",
+  "calling_code": "+94"
+ },
+ {
+  "name": "Sudan",
+  "official_name": "Republic of the Sudan",
+  "iso2": "SD",
+  "iso3": "SDN",
+  "currency": "SDG",
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "flag_emoji": "🇸🇩",
+  "flag_url": "https://flagcdn.com/w320/sd.png",
+  "timezone": "Africa/Khartoum",
+  "calling_code": "+249"
+ },
+ {
+  "name": "Suriname",
+  "official_name": "Republic of Suriname",
+  "iso2": "SR",
+  "iso3": "SUR",
+  "currency": "SRD",
+  "languages": [
+   "Dutch"
+  ],
+  "flag_emoji": "🇸🇷",
+  "flag_url": "https://flagcdn.com/w320/sr.png",
+  "timezone": "America/Paramaribo",
+  "calling_code": "+597"
+ },
+ {
+  "name": "Svalbard and Jan Mayen",
+  "official_name": "Svalbard og Jan Mayen",
+  "iso2": "SJ",
+  "iso3": "SJM",
+  "currency": "NOK",
+  "languages": [
+   "Norwegian"
+  ],
+  "flag_emoji": "🇸🇯",
+  "flag_url": "https://flagcdn.com/w320/sj.png",
+  "timezone": "Arctic/Longyearbyen",
+  "calling_code": "+4779"
+ },
+ {
+  "name": "Sweden",
+  "official_name": "Kingdom of Sweden",
+  "iso2": "SE",
+  "iso3": "SWE",
+  "currency": "SEK",
+  "languages": [
+   "Swedish"
+  ],
+  "flag_emoji": "🇸🇪",
+  "flag_url": "https://flagcdn.com/w320/se.png",
+  "timezone": "Europe/Stockholm",
+  "calling_code": "+46"
+ },
+ {
+  "name": "Switzerland",
+  "official_name": "Swiss Confederation",
+  "iso2": "CH",
+  "iso3": "CHE",
+  "currency": "CHF",
+  "languages": [
+   "French",
+   "Italian",
+   "Romansh",
+   "Swiss German"
+  ],
+  "flag_emoji": "🇨🇭",
+  "flag_url": "https://flagcdn.com/w320/ch.png",
+  "timezone": "Europe/Zurich",
+  "calling_code": "+41"
+ },
+ {
+  "name": "Syria",
+  "official_name": "Syrian Arab Republic",
+  "iso2": "SY",
+  "iso3": "SYR",
+  "currency": "SYP",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇸🇾",
+  "flag_url": "https://flagcdn.com/w320/sy.png",
+  "timezone": "Asia/Damascus",
+  "calling_code": "+963"
+ },
+ {
+  "name": "São Tomé and Príncipe",
+  "official_name": "Democratic Republic of São Tomé and Príncipe",
+  "iso2": "ST",
+  "iso3": "STP",
+  "currency": "STN",
+  "languages": [
+   "Portuguese"
+  ],
+  "flag_emoji": "🇸🇹",
+  "flag_url": "https://flagcdn.com/w320/st.png",
+  "timezone": "Africa/Sao_Tome",
+  "calling_code": "+239"
+ },
+ {
+  "name": "Taiwan",
+  "official_name": "Republic of China (Taiwan)",
+  "iso2": "TW",
+  "iso3": "TWN",
+  "currency": "TWD",
+  "languages": [
+   "Chinese"
+  ],
+  "flag_emoji": "🇹🇼",
+  "flag_url": "https://flagcdn.com/w320/tw.png",
+  "timezone": "Asia/Taipei",
+  "calling_code": "+886"
+ },
+ {
+  "name": "Tajikistan",
+  "official_name": "Republic of Tajikistan",
+  "iso2": "TJ",
+  "iso3": "TJK",
+  "currency": "TJS",
+  "languages": [
+   "Russian",
+   "Tajik"
+  ],
+  "flag_emoji": "🇹🇯",
+  "flag_url": "https://flagcdn.com/w320/tj.png",
+  "timezone": "Asia/Dushanbe",
+  "calling_code": "+992"
+ },
+ {
+  "name": "Tanzania",
+  "official_name": "United Republic of Tanzania",
+  "iso2": "TZ",
+  "iso3": "TZA",
+  "currency": "TZS",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "flag_emoji": "🇹🇿",
+  "flag_url": "https://flagcdn.com/w320/tz.png",
+  "timezone": "Africa/Dar_es_Salaam",
+  "calling_code": "+255"
+ },
+ {
+  "name": "Thailand",
+  "official_name": "Kingdom of Thailand",
+  "iso2": "TH",
+  "iso3": "THA",
+  "currency": "THB",
+  "languages": [
+   "Thai"
+  ],
+  "flag_emoji": "🇹🇭",
+  "flag_url": "https://flagcdn.com/w320/th.png",
+  "timezone": "Asia/Bangkok",
+  "calling_code": "+66"
+ },
+ {
+  "name": "Timor-Leste",
+  "official_name": "Democratic Republic of Timor-Leste",
+  "iso2": "TL",
+  "iso3": "TLS",
+  "currency": "USD",
+  "languages": [
+   "Portuguese",
+   "Tetum"
+  ],
+  "flag_emoji": "🇹🇱",
+  "flag_url": "https://flagcdn.com/w320/tl.png",
+  "timezone": "Asia/Dili",
+  "calling_code": "+670"
+ },
+ {
+  "name": "Togo",
+  "official_name": "Togolese Republic",
+  "iso2": "TG",
+  "iso3": "TGO",
+  "currency": "XOF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇹🇬",
+  "flag_url": "https://flagcdn.com/w320/tg.png",
+  "timezone": "Africa/Lome",
+  "calling_code": "+228"
+ },
+ {
+  "name": "Tokelau",
+  "official_name": "Tokelau",
+  "iso2": "TK",
+  "iso3": "TKL",
+  "currency": "NZD",
+  "languages": [
+   "English",
+   "Samoan",
+   "Tokelauan"
+  ],
+  "flag_emoji": "🇹🇰",
+  "flag_url": "https://flagcdn.com/w320/tk.png",
+  "timezone": "Pacific/Fakaofo",
+  "calling_code": "+690"
+ },
+ {
+  "name": "Tonga",
+  "official_name": "Kingdom of Tonga",
+  "iso2": "TO",
+  "iso3": "TON",
+  "currency": "TOP",
+  "languages": [
+   "English",
+   "Tongan"
+  ],
+  "flag_emoji": "🇹🇴",
+  "flag_url": "https://flagcdn.com/w320/to.png",
+  "timezone": "Pacific/Tongatapu",
+  "calling_code": "+676"
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "official_name": "Republic of Trinidad and Tobago",
+  "iso2": "TT",
+  "iso3": "TTO",
+  "currency": "TTD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇹🇹",
+  "flag_url": "https://flagcdn.com/w320/tt.png",
+  "timezone": "America/Port_of_Spain",
+  "calling_code": "+1868"
+ },
+ {
+  "name": "Tunisia",
+  "official_name": "Tunisian Republic",
+  "iso2": "TN",
+  "iso3": "TUN",
+  "currency": "TND",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇹🇳",
+  "flag_url": "https://flagcdn.com/w320/tn.png",
+  "timezone": "Africa/Tunis",
+  "calling_code": "+216"
+ },
+ {
+  "name": "Turkmenistan",
+  "official_name": "Turkmenistan",
+  "iso2": "TM",
+  "iso3": "TKM",
+  "currency": "TMT",
+  "languages": [
+   "Russian",
+   "Turkmen"
+  ],
+  "flag_emoji": "🇹🇲",
+  "flag_url": "https://flagcdn.com/w320/tm.png",
+  "timezone": "Asia/Ashgabat",
+  "calling_code": "+993"
+ },
+ {
+  "name": "Turks and Caicos Islands",
+  "official_name": "Turks and Caicos Islands",
+  "iso2": "TC",
+  "iso3": "TCA",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇹🇨",
+  "flag_url": "https://flagcdn.com/w320/tc.png",
+  "timezone": "America/Grand_Turk",
+  "calling_code": "+1649"
+ },
+ {
+  "name": "Tuvalu",
+  "official_name": "Tuvalu",
+  "iso2": "TV",
+  "iso3": "TUV",
+  "currency": "AUD",
+  "languages": [
+   "English",
+   "Tuvaluan"
+  ],
+  "flag_emoji": "🇹🇻",
+  "flag_url": "https://flagcdn.com/w320/tv.png",
+  "timezone": "Pacific/Funafuti",
+  "calling_code": "+688"
+ },
+ {
+  "name": "Türkiye",
+  "official_name": "Republic of Türkiye",
+  "iso2": "TR",
+  "iso3": "TUR",
+  "currency": "TRY",
+  "languages": [
+   "Turkish"
+  ],
+  "flag_emoji": "🇹🇷",
+  "flag_url": "https://flagcdn.com/w320/tr.png",
+  "timezone": "Europe/Istanbul",
+  "calling_code": "+90"
+ },
+ {
+  "name": "Uganda",
+  "official_name": "Republic of Uganda",
+  "iso2": "UG",
+  "iso3": "UGA",
+  "currency": "UGX",
+  "languages": [
+   "English",
+   "Swahili"
+  ],
+  "flag_emoji": "🇺🇬",
+  "flag_url": "https://flagcdn.com/w320/ug.png",
+  "timezone": "Africa/Kampala",
+  "calling_code": "+256"
+ },
+ {
+  "name": "Ukraine",
+  "official_name": "Ukraine",
+  "iso2": "UA",
+  "iso3": "UKR",
+  "currency": "UAH",
+  "languages": [
+   "Ukrainian"
+  ],
+  "flag_emoji": "🇺🇦",
+  "flag_url": "https://flagcdn.com/w320/ua.png",
+  "timezone": "Europe/Simferopol",
+  "calling_code": "+380"
+ },
+ {
+  "name": "United Arab Emirates",
+  "official_name": "United Arab Emirates",
+  "iso2": "AE",
+  "iso3": "ARE",
+  "currency": "AED",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇦🇪",
+  "flag_url": "https://flagcdn.com/w320/ae.png",
+  "timezone": "Asia/Dubai",
+  "calling_code": "+971"
+ },
+ {
+  "name": "United Kingdom",
+  "official_name": "United Kingdom of Great Britain and Northern Ireland",
+  "iso2": "GB",
+  "iso3": "GBR",
+  "currency": "GBP",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇬🇧",
+  "flag_url": "https://flagcdn.com/w320/gb.png",
+  "timezone": "Europe/London",
+  "calling_code": "+44"
+ },
+ {
+  "name": "United States",
+  "official_name": "United States of America",
+  "iso2": "US",
+  "iso3": "USA",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇺🇸",
+  "flag_url": "https://flagcdn.com/w320/us.png",
+  "timezone": "America/New_York",
+  "calling_code": "+1"
+ },
+ {
+  "name": "United States Minor Outlying Islands",
+  "official_name": "United States Minor Outlying Islands",
+  "iso2": "UM",
+  "iso3": "UMI",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇺🇲",
+  "flag_url": "https://flagcdn.com/w320/um.png",
+  "timezone": "Pacific/Midway",
+  "calling_code": "+268"
+ },
+ {
+  "name": "United States Virgin Islands",
+  "official_name": "Virgin Islands of the United States",
+  "iso2": "VI",
+  "iso3": "VIR",
+  "currency": "USD",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇻🇮",
+  "flag_url": "https://flagcdn.com/w320/vi.png",
+  "timezone": "America/St_Thomas",
+  "calling_code": "+1340"
+ },
+ {
+  "name": "Uruguay",
+  "official_name": "Oriental Republic of Uruguay",
+  "iso2": "UY",
+  "iso3": "URY",
+  "currency": "UYU",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇺🇾",
+  "flag_url": "https://flagcdn.com/w320/uy.png",
+  "timezone": "America/Montevideo",
+  "calling_code": "+598"
+ },
+ {
+  "name": "Uzbekistan",
+  "official_name": "Republic of Uzbekistan",
+  "iso2": "UZ",
+  "iso3": "UZB",
+  "currency": "UZS",
+  "languages": [
+   "Russian",
+   "Uzbek"
+  ],
+  "flag_emoji": "🇺🇿",
+  "flag_url": "https://flagcdn.com/w320/uz.png",
+  "timezone": "Asia/Samarkand",
+  "calling_code": "+998"
+ },
+ {
+  "name": "Vanuatu",
+  "official_name": "Republic of Vanuatu",
+  "iso2": "VU",
+  "iso3": "VUT",
+  "currency": "VUV",
+  "languages": [
+   "Bislama",
+   "English",
+   "French"
+  ],
+  "flag_emoji": "🇻🇺",
+  "flag_url": "https://flagcdn.com/w320/vu.png",
+  "timezone": "Pacific/Efate",
+  "calling_code": "+678"
+ },
+ {
+  "name": "Vatican City",
+  "official_name": "Vatican City State",
+  "iso2": "VA",
+  "iso3": "VAT",
+  "currency": "EUR",
+  "languages": [
+   "Italian",
+   "Latin"
+  ],
+  "flag_emoji": "🇻🇦",
+  "flag_url": "https://flagcdn.com/w320/va.png",
+  "timezone": "Europe/Vatican",
+  "calling_code": "+3"
+ },
+ {
+  "name": "Venezuela",
+  "official_name": "Bolivarian Republic of Venezuela",
+  "iso2": "VE",
+  "iso3": "VEN",
+  "currency": "VES",
+  "languages": [
+   "Spanish"
+  ],
+  "flag_emoji": "🇻🇪",
+  "flag_url": "https://flagcdn.com/w320/ve.png",
+  "timezone": "America/Caracas",
+  "calling_code": "+58"
+ },
+ {
+  "name": "Vietnam",
+  "official_name": "Socialist Republic of Vietnam",
+  "iso2": "VN",
+  "iso3": "VNM",
+  "currency": "VND",
+  "languages": [
+   "Vietnamese"
+  ],
+  "flag_emoji": "🇻🇳",
+  "flag_url": "https://flagcdn.com/w320/vn.png",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "calling_code": "+84"
+ },
+ {
+  "name": "Wallis and Futuna",
+  "official_name": "Territory of the Wallis and Futuna Islands",
+  "iso2": "WF",
+  "iso3": "WLF",
+  "currency": "XPF",
+  "languages": [
+   "French"
+  ],
+  "flag_emoji": "🇼🇫",
+  "flag_url": "https://flagcdn.com/w320/wf.png",
+  "timezone": "Pacific/Wallis",
+  "calling_code": "+681"
+ },
+ {
+  "name": "Western Sahara",
+  "official_name": "Sahrawi Arab Democratic Republic",
+  "iso2": "EH",
+  "iso3": "ESH",
+  "currency": "DZD",
+  "languages": [
+   "Berber",
+   "Hassaniya",
+   "Spanish"
+  ],
+  "flag_emoji": "🇪🇭",
+  "flag_url": "https://flagcdn.com/w320/eh.png",
+  "timezone": "Africa/El_Aaiun",
+  "calling_code": "+2"
+ },
+ {
+  "name": "Yemen",
+  "official_name": "Republic of Yemen",
+  "iso2": "YE",
+  "iso3": "YEM",
+  "currency": "YER",
+  "languages": [
+   "Arabic"
+  ],
+  "flag_emoji": "🇾🇪",
+  "flag_url": "https://flagcdn.com/w320/ye.png",
+  "timezone": "Asia/Aden",
+  "calling_code": "+967"
+ },
+ {
+  "name": "Zambia",
+  "official_name": "Republic of Zambia",
+  "iso2": "ZM",
+  "iso3": "ZMB",
+  "currency": "ZMW",
+  "languages": [
+   "English"
+  ],
+  "flag_emoji": "🇿🇲",
+  "flag_url": "https://flagcdn.com/w320/zm.png",
+  "timezone": "Africa/Lusaka",
+  "calling_code": "+260"
+ },
+ {
+  "name": "Zimbabwe",
+  "official_name": "Republic of Zimbabwe",
+  "iso2": "ZW",
+  "iso3": "ZWE",
+  "currency": "BWP",
+  "languages": [
+   "Chewa",
+   "Chibarwe",
+   "English",
+   "Kalanga",
+   "Khoisan",
+   "Ndau",
+   "Northern Ndebele",
+   "Shona",
+   "Sotho",
+   "Tonga",
+   "Tsonga",
+   "Tswana",
+   "Venda",
+   "Xhosa",
+   "Zimbabwean Sign Language"
+  ],
+  "flag_emoji": "🇿🇼",
+  "flag_url": "https://flagcdn.com/w320/zw.png",
+  "timezone": "Africa/Harare",
+  "calling_code": "+263"
+ },
+ {
+  "name": "Åland Islands",
+  "official_name": "Åland Islands",
+  "iso2": "AX",
+  "iso3": "ALA",
+  "currency": "EUR",
+  "languages": [
+   "Swedish"
+  ],
+  "flag_emoji": "🇦🇽",
+  "flag_url": "https://flagcdn.com/w320/ax.png",
+  "timezone": "Europe/Mariehamn",
+  "calling_code": "+35818"
+ }
+]

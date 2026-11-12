@@ -1,0 +1,21 @@
+version: "2"
+linters:
+  enable:
+    - bodyclose
+    - errorlint
+    - gosec
+    - misspell
+    - noctx
+    - sqlclosecheck
+    - unconvert
+  settings:
+    gosec:
+      excludes:
+        - G115 # integer conversions are bounded by validation
+  exclusions:
+    rules:
+      # Errors from deferred Close on read paths carry no actionable information.
+      - linters: [errcheck]
+        source: "^\\s*defer .*\\.Close\\(\\)"
+      - path: _test\.go
+        linters: [gosec, noctx]
