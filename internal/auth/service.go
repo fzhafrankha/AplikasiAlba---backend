@@ -306,14 +306,33 @@ func (s *Service) sendOTP(ctx context.Context, u *user.User, purpose string) err
 	return s.mail.Send(ctx, otpEmail(u, purpose, code))
 }
 
+// otpEmailHTML uses tables and inline styles because mail clients drop stylesheets.
+// Verbs: heading, name, intro, code, minutes. The colours are the app's.
+const otpEmailHTML = `<!DOCTYPE html>
+<html lang="id"><body style="margin:0;padding:0;background:#FBF7EE;font-family:Arial,Helvetica,sans-serif;color:#1F2A2E">
+<table role="presentation" width="100%%" cellpadding="0" cellspacing="0" style="background:#FBF7EE;padding:24px 12px"><tr><td align="center">
+<table role="presentation" width="100%%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#FFFFFF;border-radius:16px;overflow:hidden">
+<tr><td style="background:#0B6F6A;padding:20px 28px;font-size:24px;font-weight:900;letter-spacing:-1px;color:#FFFFFF">TREVORA</td></tr>
+<tr><td style="padding:28px">
+<h1 style="margin:0 0 16px;font-size:20px">%s</h1>
+<p style="margin:0 0 8px">Halo %s,</p>
+<p style="margin:0 0 20px">%s</p>
+<p style="margin:0 0 20px;padding:16px;background:#FBF7EE;border:2px dashed #FF6B57;border-radius:12px;text-align:center;font-size:32px;font-weight:bold;letter-spacing:8px">%s</p>
+<p style="margin:0;font-size:13px;color:#5B6669">Kode berlaku %d menit. Jangan bagikan kode ini kepada siapa pun. Abaikan email ini jika Anda tidak memintanya.</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>`
+
 func otpEmail(u *user.User, purpose, code string) mailer.Message {
-	subject, intro := "Kode verifikasi email Trevora", "Gunakan kode berikut untuk memverifikasi email Anda:"
+	subject, heading := "Kode verifikasi email Trevora", "Verifikasi email"
+	intro := "Gunakan kode berikut untuk memverifikasi email Anda:"
 	if purpose == PurposeResetPassword {
-		subject, intro = "Kode reset password Trevora", "Gunakan kode berikut untuk mengatur ulang password Anda:"
+		subject, heading = "Kode reset password Trevora", "Atur ulang kata sandi"
+		intro = "Gunakan kode berikut untuk mengatur ulang kata sandi Anda:"
 	}
-	text := fmt.Sprintf("Halo %s,\n\n%s\n\n%s\n\nKode berlaku 10 menit. Abaikan email ini jika Anda tidak memintanya.", u.Name, intro, code)
-	html := fmt.Sprintf(`<p>Halo %s,</p><p>%s</p><p style="font-size:24px;font-weight:bold;letter-spacing:4px">%s</p><p>Kode berlaku 10 menit. Abaikan email ini jika Anda tidak memintanya.</p>`,
-		htmlEscape(u.Name), intro, code)
+	minutes := int(otpTTL.Minutes())
+	text := fmt.Sprintf("Halo %s,\n\n%s\n\n%s\n\nKode berlaku %d menit. Jangan bagikan kode ini kepada siapa pun. Abaikan email ini jika Anda tidak memintanya.", u.Name, intro, code, minutes)
+	html := fmt.Sprintf(otpEmailHTML, heading, htmlEscape(u.Name), intro, code, minutes)
 	return mailer.Message{To: u.Email, Subject: subject, Text: text, HTML: html}
 }
 
