@@ -33,6 +33,22 @@ type MFASetupRequest struct {
 type MFAVerifyRequest struct {
 	MFAToken string `json:"mfa_token" binding:"required"`
 	Code     string `json:"code" binding:"required,len=6,numeric"`
+	// Method is "totp" (default) or "email", the backup address.
+	Method string `json:"method" binding:"omitempty,oneof=totp email"`
+}
+
+type MFAEmailSent struct {
+	SentTo string `json:"sent_to"`
+}
+
+type BackupEmailStatus struct {
+	Email    string `json:"email"`
+	Verified bool   `json:"verified"`
+}
+
+type SetBackupEmailRequest struct {
+	Email           string `json:"email" binding:"required,email,max=255"`
+	CurrentPassword string `json:"current_password" binding:"required,max=72"`
 }
 
 type VerifyEmailRequest struct {
@@ -67,9 +83,10 @@ type AuthResponse struct {
 	Tokens *Tokens        `json:"tokens,omitempty"`
 	// Set for admins: the client must complete /auth/mfa/verify (after /auth/mfa/setup when
 	// MFASetupRequired) to obtain tokens.
-	MFARequired      bool   `json:"mfa_required"`
-	MFASetupRequired bool   `json:"mfa_setup_required,omitempty"`
-	MFAToken         string `json:"mfa_token,omitempty"`
+	MFARequired       bool   `json:"mfa_required"`
+	MFASetupRequired  bool   `json:"mfa_setup_required,omitempty"`
+	MFAEmailAvailable bool   `json:"mfa_email_available,omitempty"`
+	MFAToken          string `json:"mfa_token,omitempty"`
 }
 
 type MFASetupResponse struct {

@@ -66,7 +66,7 @@ func (s *Service) Register(ctx context.Context, req RegisterRequest) (*AuthRespo
 	if err != nil {
 		return nil, err
 	}
-	if err := s.sendOTP(ctx, u, PurposeVerifyEmail); err != nil {
+	if err := s.sendOTP(ctx, u, PurposeVerifyEmail, u.Email); err != nil {
 		// Registration succeeded; the client can request another code.
 		logger.From(ctx).Warn("sending verification email failed", "user_id", u.ID, "err", err)
 	}
@@ -103,7 +103,7 @@ func (s *Service) Login(ctx context.Context, req LoginRequest) (*AuthResponse, e
 		if err != nil {
 			return nil, apperr.Internal(err)
 		}
-		return &AuthResponse{MFARequired: true, MFASetupRequired: u.TOTPEnabledAt == nil, MFAToken: tok}, nil
+		return &AuthResponse{MFARequired: true, MFASetupRequired: u.TOTPEnabledAt == nil, MFAEmailAvailable: hasBackupEmail(u), MFAToken: tok}, nil
 	}
 	return s.completeLogin(ctx, u)
 }
@@ -157,6 +157,17 @@ func (s *Service) VerifyMFA(ctx context.Context, req MFAVerifyRequest) (*AuthRes
 	}
 	if ok, _, _ := cache.Allow(ctx, s.rdb, "mfa:"+u.ID, 5, 5*time.Minute); !ok {
 		return nil, apperr.TooMany("TOO_MANY_MFA_ATTEMPTS", "Terlalu banyak percobaan. Coba lagi nanti.")
+	}
+	if req.Method == mfaMethodEmail {
+		if !hasBackupEmail(u) {
+			return nil, ErrMFAEmailUnavailable
+		}
+		if err := s.checkOTP(ctx, u.ID, PurposeMFALogin, req.Code); err != nil {
+			s.audit.Record(ctx, audit.Entry{ActorID: u.ID, Action: "auth.mfa_failed", TargetType: "user", TargetID: u.ID})
+			return nil, err
+		}
+		s.audit.Record(ctx, audit.Entry{ActorID: u.ID, Action: "auth.mfa_email_used", TargetType: "user", TargetID: u.ID})
+		return s.completeLogin(ctx, u)
 	}
 	secret, err := s.users.TOTPSecret(u)
 	if err != nil || secret == "" {
@@ -283,7 +294,7 @@ func (s *Service) LogoutAll(ctx context.Context, userID string) error {
 
 // ---- email OTP ----
 
-func (s *Service) sendOTP(ctx context.Context, u *user.User, purpose string) error {
+func (s *Service) sendOTP(ctx context.Context, u *user.User, purpose, to string) error {
 	if ok, reset, _ := cache.Allow(ctx, s.rdb, "otp-cooldown:"+purpose+":"+u.ID, 1, time.Minute); !ok {
 		return apperr.TooMany("OTP_COOLDOWN", fmt.Sprintf("Tunggu %d detik sebelum meminta kode baru.", int(reset.Seconds())+1))
 	}
@@ -303,7 +314,9 @@ func (s *Service) sendOTP(ctx context.Context, u *user.User, purpose string) err
 	if err != nil {
 		return apperr.Internal(err)
 	}
-	return s.mail.Send(ctx, otpEmail(u, purpose, code))
+	msg := otpEmail(u, purpose, code)
+	msg.To = to
+	return s.mail.Send(ctx, msg)
 }
 
 // otpEmailHTML uses tables and inline styles because mail clients drop stylesheets.
@@ -326,9 +339,16 @@ const otpEmailHTML = `<!DOCTYPE html>
 func otpEmail(u *user.User, purpose, code string) mailer.Message {
 	subject, heading := "Kode verifikasi email Trevora", "Verifikasi email"
 	intro := "Gunakan kode berikut untuk memverifikasi email Anda:"
-	if purpose == PurposeResetPassword {
+	switch purpose {
+	case PurposeResetPassword:
 		subject, heading = "Kode reset password Trevora", "Atur ulang kata sandi"
 		intro = "Gunakan kode berikut untuk mengatur ulang kata sandi Anda:"
+	case PurposeMFALogin:
+		subject, heading = "Kode masuk dasbor admin Trevora", "Masuk dasbor admin"
+		intro = "Gunakan kode berikut untuk masuk ke dasbor admin. Jika bukan Anda yang mencoba masuk, segera ganti kata sandi."
+	case PurposeMFAEmailSetup:
+		subject, heading = "Kode email cadangan Trevora", "Konfirmasi email cadangan"
+		intro = "Gunakan kode berikut untuk menjadikan alamat ini email cadangan akun admin Trevora:"
 	}
 	minutes := int(otpTTL.Minutes())
 	text := fmt.Sprintf("Halo %s,\n\n%s\n\n%s\n\nKode berlaku %d menit. Jangan bagikan kode ini kepada siapa pun. Abaikan email ini jika Anda tidak memintanya.", u.Name, intro, code, minutes)
@@ -385,7 +405,7 @@ func (s *Service) SendEmailVerification(ctx context.Context, userID string) erro
 	if u.EmailVerified() {
 		return apperr.Conflict("EMAIL_ALREADY_VERIFIED", "Email sudah terverifikasi.")
 	}
-	return s.sendOTP(ctx, u, PurposeVerifyEmail)
+	return s.sendOTP(ctx, u, PurposeVerifyEmail, u.Email)
 }
 
 func (s *Service) VerifyEmail(ctx context.Context, userID, code string) error {
@@ -408,7 +428,7 @@ func (s *Service) ForgotPassword(ctx context.Context, email string) error {
 	if err != nil || u == nil || u.Status != user.StatusActive || u.AnonymizedAt != nil {
 		return err
 	}
-	if err := s.sendOTP(ctx, u, PurposeResetPassword); err != nil {
+	if err := s.sendOTP(ctx, u, PurposeResetPassword, u.Email); err != nil {
 		if e, ok := apperr.As(err); ok && e.Status == 429 {
 			return nil
 		}

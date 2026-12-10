@@ -17,6 +17,8 @@ type RefreshToken struct {
 const (
 	PurposeVerifyEmail   = "verify_email"
 	PurposeResetPassword = "reset_password"
+	PurposeMFALogin      = "mfa_login"
+	PurposeMFAEmailSetup = "mfa_email_setup"
 )
 
 type EmailOTP struct {

@@ -212,6 +212,14 @@ func (s *Service) SetPassword(ctx context.Context, id, pw string) error {
 	return s.update(ctx, id, map[string]any{"password_hash": hash})
 }
 
+func (s *Service) SetMFAEmail(ctx context.Context, id, email string) error {
+	return s.update(ctx, id, map[string]any{"mfa_email": email, "mfa_email_verified_at": nil})
+}
+
+func (s *Service) MarkMFAEmailVerified(ctx context.Context, id string) error {
+	return s.update(ctx, id, map[string]any{"mfa_email_verified_at": time.Now().UTC()})
+}
+
 func (s *Service) TouchLogin(ctx context.Context, id string) {
 	_ = s.repo.Update(ctx, id, map[string]any{"last_login_at": time.Now().UTC()})
 }
@@ -509,6 +517,8 @@ func (s *Service) DeleteAccount(ctx context.Context, userID, password string) er
 			"password_hash":         "",
 			"totp_secret_encrypted": nil,
 			"totp_enabled_at":       nil,
+			"mfa_email":             nil,
+			"mfa_email_verified_at": nil,
 			"status":                StatusInactive,
 			"anonymized_at":         now,
 		})

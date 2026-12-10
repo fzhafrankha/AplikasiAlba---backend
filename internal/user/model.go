@@ -30,11 +30,14 @@ type User struct {
 	EmailVerifiedAt     *time.Time
 	TOTPSecretEncrypted []byte     `gorm:"column:totp_secret_encrypted" json:"-"`
 	TOTPEnabledAt       *time.Time `gorm:"column:totp_enabled_at"`
-	LastLoginAt         *time.Time
-	AnonymizedAt        *time.Time
-	CreatedAt           time.Time
-	UpdatedAt           time.Time
-	DeletedAt           gorm.DeletedAt
+	// Admin backup second factor; never part of UserView, other admins must not see it.
+	MFAEmail           *string    `gorm:"column:mfa_email" json:"-"`
+	MFAEmailVerifiedAt *time.Time `gorm:"column:mfa_email_verified_at" json:"-"`
+	LastLoginAt        *time.Time
+	AnonymizedAt       *time.Time
+	CreatedAt          time.Time
+	UpdatedAt          time.Time
+	DeletedAt          gorm.DeletedAt
 }
 
 func (u *User) EmailVerified() bool { return u.EmailVerifiedAt != nil }

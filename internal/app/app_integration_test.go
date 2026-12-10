@@ -45,6 +45,7 @@ type env struct {
 	store  *memStorage
 	app    *app.App
 	admin  string
+	mail   *capture
 	bank   string
 	jp, id string
 }
@@ -78,13 +79,14 @@ func setup(t *testing.T) *env {
 		BFFSharedSecret: testBFFSecret,
 	}
 	store := &memStorage{objs: map[string]string{}}
+	mail := &capture{}
 	a, err := app.New(ctx, cfg, log, db, rdb, app.Dependencies{
-		Mailer: mailer.Log{L: log}, Pusher: notification.LogPusher{L: log}, AI: ai.Unconfigured{}, Storage: store,
+		Mailer: mail, Pusher: notification.LogPusher{L: log}, AI: ai.Unconfigured{}, Storage: store,
 	})
 	if err != nil {
 		t.Fatal(err)
 	}
-	e := &env{t: t, srv: httptest.NewServer(a.Handler), db: db, rdb: rdb, issuer: authn.NewIssuer(cfg.JWTAccessSecret, cfg.AccessTokenTTL), store: store, app: a}
+	e := &env{t: t, srv: httptest.NewServer(a.Handler), db: db, rdb: rdb, issuer: authn.NewIssuer(cfg.JWTAccessSecret, cfg.AccessTokenTTL), store: store, app: a, mail: mail}
 	t.Cleanup(e.srv.Close)
 	db.Raw("SELECT id FROM countries WHERE iso_code = 'JPN'").Scan(&e.jp)
 	db.Raw("SELECT id FROM countries WHERE iso_code = 'IDN'").Scan(&e.id)
@@ -170,6 +172,21 @@ func errCode(m map[string]any) string {
 	}
 	return ""
 }
+
+// capture keeps the mail the app would have sent.
+type capture struct {
+	mu   sync.Mutex
+	sent []mailer.Message
+}
+
+func (c *capture) Send(_ context.Context, m mailer.Message) error {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	c.sent = append(c.sent, m)
+	return nil
+}
+
+func toJSON(v any) string { b, _ := json.Marshal(v); return string(b) }
 
 // memStorage stands in for R2: "uploaded" objects are registered with put.
 type memStorage struct {

@@ -6,6 +6,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"
 
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
 	"github.com/zhafran/trevora-backend/internal/platform/httpx"
 	"github.com/zhafran/trevora-backend/internal/platform/middleware"
 	"github.com/zhafran/trevora-backend/internal/platform/response"
@@ -27,6 +28,7 @@ func (h *Handler) Routes(public, authed *gin.RouterGroup) {
 	a.POST("/login", h.login)
 	a.POST("/mfa/setup", h.mfaSetup)
 	a.POST("/mfa/verify", h.mfaVerify)
+	a.POST("/mfa/email/send", h.mfaEmailSend)
 	a.POST("/refresh", middleware.RateLimit(h.rdb, "auth-refresh", 30, time.Minute), h.refresh)
 	a.POST("/forgot-password", h.forgotPassword)
 	a.POST("/reset-password", h.resetPassword)
@@ -37,6 +39,11 @@ func (h *Handler) Routes(public, authed *gin.RouterGroup) {
 	me.POST("/email/send-verification", strict, h.sendVerification)
 	me.POST("/email/verify", strict, h.verifyEmail)
 	me.POST("/change-password", strict, h.changePassword)
+
+	backup := authed.Group("/me/mfa-email", middleware.RequireRole(authn.RoleAdmin))
+	backup.GET("", h.backupEmail)
+	backup.POST("", strict, h.setBackupEmail)
+	backup.POST("/verify", strict, h.verifyBackupEmail)
 }
 
 func (h *Handler) register(c *gin.Context) {
@@ -77,6 +84,41 @@ func (h *Handler) mfaVerify(c *gin.Context) {
 	}
 	out, err := h.svc.VerifyMFA(c.Request.Context(), req)
 	response.Result(c, out, err)
+}
+
+func (h *Handler) mfaEmailSend(c *gin.Context) {
+	var req MFASetupRequest
+	if err := httpx.BindJSON(c, &req); err != nil {
+		response.Error(c, err)
+		return
+	}
+	out, err := h.svc.SendMFAEmail(c.Request.Context(), req)
+	response.Result(c, out, err)
+}
+
+func (h *Handler) backupEmail(c *gin.Context) {
+	out, err := h.svc.BackupEmail(c.Request.Context(), middleware.Principal(c).UserID)
+	response.Result(c, out, err)
+}
+
+func (h *Handler) setBackupEmail(c *gin.Context) {
+	var req SetBackupEmailRequest
+	if err := httpx.BindJSON(c, &req); err != nil {
+		response.Error(c, err)
+		return
+	}
+	err := h.svc.SetBackupEmail(c.Request.Context(), middleware.Principal(c).UserID, req)
+	response.Result(c, gin.H{"sent": true}, err)
+}
+
+func (h *Handler) verifyBackupEmail(c *gin.Context) {
+	var req VerifyEmailRequest
+	if err := httpx.BindJSON(c, &req); err != nil {
+		response.Error(c, err)
+		return
+	}
+	err := h.svc.VerifyBackupEmail(c.Request.Context(), middleware.Principal(c).UserID, req.Code)
+	response.Result(c, gin.H{"verified": true}, err)
 }
 
 func (h *Handler) refresh(c *gin.Context) {
