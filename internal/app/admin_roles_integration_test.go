@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
 )
 
 func TestAdminSubRolePermissions(t *testing.T) {
@@ -130,11 +130,11 @@ func TestBFFForwardedClientIP(t *testing.T) {
 	e := setup(t)
 	uid, _ := e.user(authn.RoleTraveller)
 	if st, out := e.do("PATCH", "/api/v1/admin/users/"+uid, e.admin, map[string]any{"name": "Renamed"},
-		"X-Alba-BFF-Secret", "wrong", "X-Alba-Client-IP", "203.0.113.9"); st != 200 {
+		"X-Trevora-BFF-Secret", "wrong", "X-Trevora-Client-IP", "203.0.113.9"); st != 200 {
 		t.Fatal(st, out)
 	}
 	if st, out := e.do("PATCH", "/api/v1/admin/users/"+uid, e.admin, map[string]any{"status": "suspended"},
-		"X-Alba-BFF-Secret", testBFFSecret, "X-Alba-Client-IP", "198.51.100.7"); st != 200 {
+		"X-Trevora-BFF-Secret", testBFFSecret, "X-Trevora-Client-IP", "198.51.100.7"); st != 200 {
 		t.Fatal(st, out)
 	}
 	if ip := e.val("SELECT ip FROM audit_logs WHERE action = 'admin.change_user_status' AND target_id = ?", uid); ip != "198.51.100.7" {

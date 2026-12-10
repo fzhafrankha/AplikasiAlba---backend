@@ -16,15 +16,15 @@ import (
 	"github.com/redis/go-redis/v9"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/document"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/internal/tourguide"
-	"github.com/zhafran/alba-backend/internal/trip"
-	"github.com/zhafran/alba-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/document"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/tourguide"
+	"github.com/zhafran/trevora-backend/internal/trip"
+	"github.com/zhafran/trevora-backend/internal/user"
 )
 
 const (

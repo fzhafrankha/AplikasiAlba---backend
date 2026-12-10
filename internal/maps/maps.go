@@ -18,12 +18,12 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/httpx"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/httpx"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
 )
 
 var ErrMapsUnavailable = apperr.New(http.StatusServiceUnavailable, "MAPS_UNAVAILABLE", "Layanan peta belum dikonfigurasi.")

@@ -10,12 +10,12 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/gorilla/websocket"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/httpx"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/httpx"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
 )
 
 type Handler struct {

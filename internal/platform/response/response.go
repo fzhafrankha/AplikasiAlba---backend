@@ -7,8 +7,8 @@ import (
 	sentrygin "github.com/getsentry/sentry-go/gin"
 	"github.com/gin-gonic/gin"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
 )
 
 type Meta struct {

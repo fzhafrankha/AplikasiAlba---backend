@@ -11,17 +11,17 @@ import (
 	"github.com/shopspring/decimal"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/audit"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/crypto"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/settings"
-	"github.com/zhafran/alba-backend/internal/platform/types"
-	"github.com/zhafran/alba-backend/internal/upload"
-	"github.com/zhafran/alba-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/audit"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/crypto"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/settings"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/upload"
+	"github.com/zhafran/trevora-backend/internal/user"
 )
 
 var (

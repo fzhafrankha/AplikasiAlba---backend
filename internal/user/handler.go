@@ -3,10 +3,10 @@ package user
 import (
 	"github.com/gin-gonic/gin"
 
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/httpx"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/httpx"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
 )
 
 type Handler struct{ svc *Service }
@@ -75,7 +75,7 @@ func (h *Handler) export(c *gin.Context) {
 		response.Error(c, err)
 		return
 	}
-	c.Header("Content-Disposition", `attachment; filename="alba-data-export.json"`)
+	c.Header("Content-Disposition", `attachment; filename="trevora-data-export.json"`)
 	response.OK(c, out)
 }
 

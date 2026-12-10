@@ -13,15 +13,15 @@ import (
 	"github.com/redis/go-redis/v9"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/booking"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/audit"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/types"
-	"github.com/zhafran/alba-backend/internal/upload"
-	"github.com/zhafran/alba-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/booking"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/audit"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/upload"
+	"github.com/zhafran/trevora-backend/internal/user"
 )
 
 const (
@@ -146,7 +146,7 @@ func (s *Service) roomViews(ctx context.Context, p authn.Principal, rooms []Room
 			v.Counterpart = &b
 		} else {
 			// Support room seen by its owner: the counterpart is the support team.
-			v.Counterpart = &user.Basic{Name: "Alba Support", Role: authn.RoleAdmin}
+			v.Counterpart = &user.Basic{Name: "Trevora Support", Role: authn.RoleAdmin}
 		}
 		if p.Role == authn.RoleAdmin {
 			v.AssignedAdminID = r.AssignedAdminID
@@ -216,7 +216,7 @@ func (s *Service) recipients(r *Room, senderID string) (users []string, broadcas
 // ---- rooms ----
 
 type CreateRoomRequest struct {
-	// Kind: "guide" (traveller<->guide via a booking) or "support" (with Alba admins).
+	// Kind: "guide" (traveller<->guide via a booking) or "support" (with Trevora admins).
 	Kind      string `json:"kind" binding:"required,oneof=guide support"`
 	BookingID string `json:"booking_id" binding:"required_if=Kind guide,omitempty,uuid"`
 	Subject   string `json:"subject" binding:"max=150"`
@@ -470,7 +470,7 @@ func (s *Service) pushOffline(ctx context.Context, sender authn.Principal, r *Ro
 	basics, _ := s.users.Basics(ctx, []string{sender.UserID})
 	name := basics[sender.UserID].Name
 	if sender.Role == authn.RoleAdmin {
-		name = "Alba Support"
+		name = "Trevora Support"
 	}
 	body := "Mengirim lampiran"
 	switch m.Type {

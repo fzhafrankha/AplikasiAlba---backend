@@ -6,7 +6,7 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
 )
 
 // Turn is one message of a conversation passed to the provider.

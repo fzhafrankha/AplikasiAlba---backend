@@ -9,10 +9,10 @@ import (
 	"github.com/shopspring/decimal"
 	"gorm.io/gorm/clause"
 
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/audit"
-	"github.com/zhafran/alba-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/audit"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
 )
 
 // ---- guide earnings & payouts ----

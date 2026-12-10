@@ -24,7 +24,7 @@ type Config struct {
 	// ClientIPHeader names a header set by the edge proxy with the real client IP (e.g. X-Real-IP).
 	ClientIPHeader string
 	// BFFSharedSecret authenticates the admin dashboard BFF, which forwards the browser's IP and
-	// user agent in X-Alba-Client-IP / X-Alba-Client-UA. Empty = those headers are ignored.
+	// user agent in X-Trevora-Client-IP / X-Trevora-Client-UA. Empty = those headers are ignored.
 	BFFSharedSecret string
 
 	JWTAccessSecret []byte
@@ -87,7 +87,7 @@ func Load() (*Config, error) {
 		SMTPPort:     getenv("SMTP_PORT", "587"),
 		SMTPUsername: os.Getenv("SMTP_USERNAME"),
 		SMTPPassword: os.Getenv("SMTP_PASSWORD"),
-		EmailFrom:    getenv("EMAIL_FROM", "Alba <no-reply@example.com>"),
+		EmailFrom:    getenv("EMAIL_FROM", "Trevora <no-reply@example.com>"),
 
 		AIBaseURL:         strings.TrimRight(getenv("AI_BASE_URL", "https://api.openai.com/v1"), "/"),
 		AIAPIKey:          os.Getenv("AI_API_KEY"),

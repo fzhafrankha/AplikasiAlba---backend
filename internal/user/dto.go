@@ -3,7 +3,7 @@ package user
 import (
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
 )
 
 var TravelPreferenceOptions = []string{"nature", "culture", "shopping", "food", "adventure", "history", "family", "luxury", "budget", "photography"}

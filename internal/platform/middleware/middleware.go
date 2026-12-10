@@ -18,20 +18,20 @@ import (
 	"github.com/google/uuid"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/internal/platform/reqctx"
-	"github.com/zhafran/alba-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/platform/reqctx"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
 )
 
 const RequestIDHeader = "X-Request-ID"
 
 const (
-	BFFSecretHeader   = "X-Alba-BFF-Secret"
-	BFFClientIPHeader = "X-Alba-Client-IP"
-	BFFClientUAHeader = "X-Alba-Client-UA"
+	BFFSecretHeader   = "X-Trevora-BFF-Secret"
+	BFFClientIPHeader = "X-Trevora-Client-IP"
+	BFFClientUAHeader = "X-Trevora-Client-UA"
 	clientIPKey       = "client_ip"
 	clientUAKey       = "client_ua"
 )

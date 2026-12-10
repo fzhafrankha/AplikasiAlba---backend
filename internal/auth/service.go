@@ -11,23 +11,23 @@ import (
 	"github.com/redis/go-redis/v9"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/audit"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/crypto"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/internal/platform/mailer"
-	"github.com/zhafran/alba-backend/internal/platform/reqctx"
-	"github.com/zhafran/alba-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/audit"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/crypto"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/platform/mailer"
+	"github.com/zhafran/trevora-backend/internal/platform/reqctx"
+	"github.com/zhafran/trevora-backend/internal/user"
 )
 
 const (
 	otpTTL         = 10 * time.Minute
 	otpMaxAttempts = 5
 	mfaTokenTTL    = 5 * time.Minute
-	totpIssuer     = "Alba Admin"
+	totpIssuer     = "Trevora Admin"
 )
 
 var (
@@ -307,9 +307,9 @@ func (s *Service) sendOTP(ctx context.Context, u *user.User, purpose string) err
 }
 
 func otpEmail(u *user.User, purpose, code string) mailer.Message {
-	subject, intro := "Kode verifikasi email Alba", "Gunakan kode berikut untuk memverifikasi email Anda:"
+	subject, intro := "Kode verifikasi email Trevora", "Gunakan kode berikut untuk memverifikasi email Anda:"
 	if purpose == PurposeResetPassword {
-		subject, intro = "Kode reset password Alba", "Gunakan kode berikut untuk mengatur ulang password Anda:"
+		subject, intro = "Kode reset password Trevora", "Gunakan kode berikut untuk mengatur ulang password Anda:"
 	}
 	text := fmt.Sprintf("Halo %s,\n\n%s\n\n%s\n\nKode berlaku 10 menit. Abaikan email ini jika Anda tidak memintanya.", u.Name, intro, code)
 	html := fmt.Sprintf(`<p>Halo %s,</p><p>%s</p><p style="font-size:24px;font-weight:bold;letter-spacing:4px">%s</p><p>Kode berlaku 10 menit. Abaikan email ini jika Anda tidak memintanya.</p>`,

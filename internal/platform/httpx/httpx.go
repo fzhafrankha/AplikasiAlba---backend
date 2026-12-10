@@ -15,7 +15,7 @@ import (
 	"github.com/go-playground/validator/v10"
 	"github.com/google/uuid"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
 )
 
 func init() {

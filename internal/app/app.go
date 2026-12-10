@@ -13,33 +13,33 @@ import (
 	"github.com/redis/go-redis/v9"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/admin"
-	"github.com/zhafran/alba-backend/internal/ai"
-	"github.com/zhafran/alba-backend/internal/auth"
-	"github.com/zhafran/alba-backend/internal/booking"
-	"github.com/zhafran/alba-backend/internal/chat"
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/document"
-	"github.com/zhafran/alba-backend/internal/home"
-	"github.com/zhafran/alba-backend/internal/maps"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/payment"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/audit"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/config"
-	"github.com/zhafran/alba-backend/internal/platform/crypto"
-	"github.com/zhafran/alba-backend/internal/platform/jobs"
-	"github.com/zhafran/alba-backend/internal/platform/mailer"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
-	"github.com/zhafran/alba-backend/internal/platform/settings"
-	"github.com/zhafran/alba-backend/internal/platform/storage"
-	"github.com/zhafran/alba-backend/internal/tourguide"
-	"github.com/zhafran/alba-backend/internal/trip"
-	"github.com/zhafran/alba-backend/internal/upload"
-	"github.com/zhafran/alba-backend/internal/user"
-	"github.com/zhafran/alba-backend/internal/visa"
+	"github.com/zhafran/trevora-backend/internal/admin"
+	"github.com/zhafran/trevora-backend/internal/ai"
+	"github.com/zhafran/trevora-backend/internal/auth"
+	"github.com/zhafran/trevora-backend/internal/booking"
+	"github.com/zhafran/trevora-backend/internal/chat"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/document"
+	"github.com/zhafran/trevora-backend/internal/home"
+	"github.com/zhafran/trevora-backend/internal/maps"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/payment"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/audit"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/config"
+	"github.com/zhafran/trevora-backend/internal/platform/crypto"
+	"github.com/zhafran/trevora-backend/internal/platform/jobs"
+	"github.com/zhafran/trevora-backend/internal/platform/mailer"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/platform/settings"
+	"github.com/zhafran/trevora-backend/internal/platform/storage"
+	"github.com/zhafran/trevora-backend/internal/tourguide"
+	"github.com/zhafran/trevora-backend/internal/trip"
+	"github.com/zhafran/trevora-backend/internal/upload"
+	"github.com/zhafran/trevora-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/visa"
 )
 
 type App struct {
@@ -114,7 +114,7 @@ func New(ctx context.Context, cfg *config.Config, log *slog.Logger, db *gorm.DB,
 	users := user.NewService(user.NewRepository(db), db, cipher, uploads, auditLog, rdb, cfg.AccessTokenTTL)
 	// OTP codes are HMAC'd with a key derived from the encryption key.
 	authSvc := auth.NewService(auth.NewRepository(db), db, users, issuer, cfg.RefreshTokenTTL, deps.Mailer, rdb, auditLog,
-		[]byte(crypto.HMACHex(cfg.EncryptionKey, "alba-otp-v1")))
+		[]byte(crypto.HMACHex(cfg.EncryptionKey, "trevora-otp-v1")))
 	places := country.NewService(country.NewRepository(db), db, auditLog)
 	visaSvc := visa.NewService(db, users, places, auditLog)
 	tours := tourguide.NewService(tourguide.NewRepository(db), db, users, places, uploads, st, cipher, notify, auditLog)

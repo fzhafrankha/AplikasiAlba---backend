@@ -12,13 +12,13 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
 )
 
 const maxTripDays = 60

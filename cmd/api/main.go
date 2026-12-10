@@ -1,4 +1,4 @@
-// Command api runs the Alba backend HTTP + WebSocket server and its scheduled jobs.
+// Command api runs the Trevora backend HTTP + WebSocket server and its scheduled jobs.
 package main
 
 import (
@@ -13,12 +13,12 @@ import (
 
 	"github.com/getsentry/sentry-go"
 
-	"github.com/zhafran/alba-backend/internal/app"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/config"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/seeds"
+	"github.com/zhafran/trevora-backend/internal/app"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/config"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/seeds"
 )
 
 func main() {

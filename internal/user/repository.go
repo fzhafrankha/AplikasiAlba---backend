@@ -6,7 +6,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
 )
 
 type Repository struct{ db *gorm.DB }

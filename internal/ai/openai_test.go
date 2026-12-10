@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
 )
 
 func reply(w http.ResponseWriter, content, finish string) {

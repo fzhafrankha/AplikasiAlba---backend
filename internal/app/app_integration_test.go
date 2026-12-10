@@ -22,16 +22,16 @@ import (
 	"github.com/redis/go-redis/v9"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/ai"
-	"github.com/zhafran/alba-backend/internal/app"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/cache"
-	"github.com/zhafran/alba-backend/internal/platform/config"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/mailer"
-	"github.com/zhafran/alba-backend/internal/platform/storage"
-	"github.com/zhafran/alba-backend/seeds"
+	"github.com/zhafran/trevora-backend/internal/ai"
+	"github.com/zhafran/trevora-backend/internal/app"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/config"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/mailer"
+	"github.com/zhafran/trevora-backend/internal/platform/storage"
+	"github.com/zhafran/trevora-backend/seeds"
 )
 
 const testBFFSecret = "test-bff-secret-test-bff-secret-0123"
@@ -206,7 +206,7 @@ func (e *env) proof(userID string) string {
 func (e *env) bankAccount() string {
 	if e.bank == "" {
 		e.bank = uuid.NewString()
-		e.exec("INSERT INTO platform_bank_accounts (id, bank_name, account_number, account_holder, currency) VALUES (?, 'BCA', '123', 'PT Alba', 'IDR')", e.bank)
+		e.exec("INSERT INTO platform_bank_accounts (id, bank_name, account_number, account_holder, currency) VALUES (?, 'BCA', '123', 'PT Trevora', 'IDR')", e.bank)
 	}
 	return e.bank
 }

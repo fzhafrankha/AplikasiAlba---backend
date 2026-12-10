@@ -3,7 +3,7 @@ package auth
 import (
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/user"
 )
 
 type RegisterRequest struct {

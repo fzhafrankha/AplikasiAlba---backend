@@ -16,7 +16,7 @@ jobs:
         image: mysql:8.4
         env:
           MYSQL_ROOT_PASSWORD: root
-          MYSQL_DATABASE: alba_test
+          MYSQL_DATABASE: trevora_test
         ports: ["3306:3306"]
         options: >-
           --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot"
@@ -26,7 +26,7 @@ jobs:
         ports: ["6379:6379"]
         options: --health-cmd="redis-cli ping" --health-interval=5s --health-retries=20
     env:
-      TEST_DATABASE_URL: mysql://root:root@127.0.0.1:3306/alba_test
+      TEST_DATABASE_URL: mysql://root:root@127.0.0.1:3306/trevora_test
       TEST_REDIS_URL: redis://127.0.0.1:6379/1
     steps:
       - uses: actions/checkout@v4
@@ -46,4 +46,4 @@ jobs:
       - name: Build
         run: CGO_ENABLED=0 go build ./cmd/...
       - name: Docker build
-        run: docker build -t alba-backend:ci .
+        run: docker build -t trevora-backend:ci .

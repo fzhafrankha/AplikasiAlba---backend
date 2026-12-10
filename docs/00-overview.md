@@ -1,6 +1,6 @@
 # 00 — Overview
 
-> Sumber: `Alba's product.md`. Dokumen ini adalah terjemahan teknis dari spec produk tersebut untuk membangun backend **Traveller Assistant System**.
+> Sumber: `Trevora's product.md`. Dokumen ini adalah terjemahan teknis dari spec produk tersebut untuk membangun backend **Traveller Assistant System**.
 
 ## 1. Apa produk ini
 

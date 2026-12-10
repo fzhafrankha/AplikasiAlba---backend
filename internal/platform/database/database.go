@@ -18,7 +18,7 @@ import (
 	"gorm.io/gorm"
 	gormlogger "gorm.io/gorm/logger"
 
-	"github.com/zhafran/alba-backend/migrations"
+	"github.com/zhafran/trevora-backend/migrations"
 )
 
 // DSN converts a Railway-style mysql://user:pass@host:port/db URL into a go-sql-driver DSN.

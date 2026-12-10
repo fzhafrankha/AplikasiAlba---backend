@@ -6,18 +6,18 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"github.com/zhafran/alba-backend/internal/booking"
-	"github.com/zhafran/alba-backend/internal/country"
-	"github.com/zhafran/alba-backend/internal/document"
-	"github.com/zhafran/alba-backend/internal/notification"
-	"github.com/zhafran/alba-backend/internal/payment"
-	"github.com/zhafran/alba-backend/internal/platform/authn"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
-	"github.com/zhafran/alba-backend/internal/tourguide"
-	"github.com/zhafran/alba-backend/internal/trip"
-	"github.com/zhafran/alba-backend/internal/user"
-	"github.com/zhafran/alba-backend/internal/visa"
+	"github.com/zhafran/trevora-backend/internal/booking"
+	"github.com/zhafran/trevora-backend/internal/country"
+	"github.com/zhafran/trevora-backend/internal/document"
+	"github.com/zhafran/trevora-backend/internal/notification"
+	"github.com/zhafran/trevora-backend/internal/payment"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/tourguide"
+	"github.com/zhafran/trevora-backend/internal/trip"
+	"github.com/zhafran/trevora-backend/internal/user"
+	"github.com/zhafran/trevora-backend/internal/visa"
 )
 
 type Handler struct {

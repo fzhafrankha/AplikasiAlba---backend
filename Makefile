@@ -17,8 +17,8 @@ migrate:
 test-unit:
 	go test $(GOFLAGS) -short ./...
 
-# Integration tests need MySQL and Redis (make deps-up) and the alba_test database.
-TEST_DATABASE_URL ?= mysql://alba:alba@localhost:3306/alba_test
+# Integration tests need MySQL and Redis (make deps-up) and the trevora_test database.
+TEST_DATABASE_URL ?= mysql://trevora:trevora@localhost:3306/trevora_test
 TEST_REDIS_URL ?= redis://localhost:6379/1
 test:
 	TEST_DATABASE_URL=$(TEST_DATABASE_URL) TEST_REDIS_URL=$(TEST_REDIS_URL) go test $(GOFLAGS) -race -count=1 ./...
@@ -31,7 +31,7 @@ build:
 	CGO_ENABLED=0 go build -o bin/api ./cmd/api && CGO_ENABLED=0 go build -o bin/migrate ./cmd/migrate
 
 docker:
-	docker build -t alba-backend .
+	docker build -t trevora-backend .
 
 bucket:
-	curl -s -X PUT http://localhost:9000/alba >/dev/null && echo "bucket alba ready"
+	curl -s -X PUT http://localhost:9000/trevora >/dev/null && echo "bucket trevora ready"

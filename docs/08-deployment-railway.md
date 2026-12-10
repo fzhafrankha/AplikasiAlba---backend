@@ -5,7 +5,7 @@
 ## 1. Topologi service di Railway
 
 ```
-Railway Project: alba-backend
+Railway Project: trevora-backend
 ├── Environment: staging     (akun Gmail/SMTP & AI terpisah dari production, rekening bank dummy, data dummy)
 │   ├── Service: api   (Dockerfile, ≥1 instance)
 │   ├── Plugin: MySQL
@@ -31,19 +31,19 @@ Dibaca `config.Load()`; contoh lengkap di `.env.example`. "Wajib deployed" = waj
 | `REDIS_URL` | `redis://localhost:6379/0` | (plugin) | dari plugin Redis Railway |
 | `MIGRATE_ON_START` | `false` | — | `true` → API menjalankan migration + seed negara saat start. Di Railway biarkan `false` dan pakai pre-deploy command (§3); `.env.example` lokal mengisi `true` |
 | `RUN_JOBS` | `true` | — | `false` untuk instance yang tidak boleh menjalankan scheduler |
-| `CORS_ALLOWED_ORIGINS` | kosong | — | origin web admin dashboard (dipisah koma), misal `https://admin.alba.app`; REST dashboard lewat BFF (server-to-server), tetapi origin ini tetap wajib untuk origin check WebSocket chat yang tersambung langsung dari browser |
+| `CORS_ALLOWED_ORIGINS` | kosong | — | origin web admin dashboard (dipisah koma), misal `https://admin.trevora.app`; REST dashboard lewat BFF (server-to-server), tetapi origin ini tetap wajib untuk origin check WebSocket chat yang tersambung langsung dari browser |
 | `CLIENT_IP_HEADER` | kosong | — | header berisi IP klien asli yang di-set edge proxy (dipakai sebagai `gin.TrustedPlatform`), misal `X-Real-IP` |
-| `BFF_SHARED_SECRET` | kosong | disarankan | rahasia bersama dengan BFF admin dashboard (Next.js di Vercel), min 32 byte. Bila header `X-Alba-BFF-Secret` cocok, backend memakai `X-Alba-Client-IP`/`X-Alba-Client-UA` sebagai IP/UA klien (audit log, rate limit). Kosong = header itu diabaikan |
+| `BFF_SHARED_SECRET` | kosong | disarankan | rahasia bersama dengan BFF admin dashboard (Next.js di Vercel), min 32 byte. Bila header `X-Trevora-BFF-Secret` cocok, backend memakai `X-Trevora-Client-IP`/`X-Trevora-Client-UA` sebagai IP/UA klien (audit log, rate limit). Kosong = header itu diabaikan |
 | `TRUSTED_PROXIES` | kosong | — | daftar IP/CIDR proxy terpercaya untuk `X-Forwarded-For` (koma). Kosong = tidak percaya proxy mana pun |
 | `JWT_ACCESS_SECRET` | secret dev tetap | ✓ (≥ 32 byte) | HMAC access token. Generate: `openssl rand -base64 48` |
-| `ENCRYPTION_KEY` | key dev tetap | ✓ | base64 dari **tepat 32 byte** (AES-256-GCM untuk paspor, rekening bank, TOTP secret). **Key HMAC OTP diturunkan dari key ini** (`HMAC(ENCRYPTION_KEY, "alba-otp-v1")`) — tidak ada `OTP_HMAC_SECRET`. Generate: `openssl rand -base64 32` |
+| `ENCRYPTION_KEY` | key dev tetap | ✓ | base64 dari **tepat 32 byte** (AES-256-GCM untuk paspor, rekening bank, TOTP secret). **Key HMAC OTP diturunkan dari key ini** (`HMAC(ENCRYPTION_KEY, "trevora-otp-v1")`) — tidak ada `OTP_HMAC_SECRET`. Generate: `openssl rand -base64 32` |
 | `ACCESS_TOKEN_TTL` | `15m` | — | durasi Go |
 | `REFRESH_TOKEN_TTL` | `720h` (30 hari) | — | durasi Go |
 | `SMTP_HOST` | `smtp.gmail.com` | — | [05-integrations.md](05-integrations.md#email-smtp-gmail). STARTTLS wajib |
 | `SMTP_PORT` | `587` | — | port submission STARTTLS (465/SMTPS tidak didukung) |
 | `SMTP_USERNAME` | kosong (→ email dicetak ke log) | ✓ | alamat Gmail pengirim |
 | `SMTP_PASSWORD` | kosong | ✓ | **Gmail App Password** (butuh 2-Step Verification), bukan password akun |
-| `EMAIL_FROM` | `Alba <no-reply@example.com>` | ✓ | harus alamat Gmail `SMTP_USERNAME` atau alias "Send mail as" yang terverifikasi |
+| `EMAIL_FROM` | `Trevora <no-reply@example.com>` | ✓ | harus alamat Gmail `SMTP_USERNAME` atau alias "Send mail as" yang terverifikasi |
 | `AI_BASE_URL` | `https://api.openai.com/v1` | — | endpoint OpenAI-compatible apa pun ([05-integrations.md](05-integrations.md#ai-openai-compatible)) |
 | `AI_API_KEY` | kosong | ✓ hanya bila `AI_BASE_URL` = `api.openai.com` | Bearer token ke provider |
 | `AI_MODEL` | kosong (→ `503 AI_NOT_CONFIGURED`) | ✓ | chat, rekomendasi, itinerary |
@@ -82,7 +82,7 @@ Secret hanya di Railway Variables; repo hanya berisi `.env.example` (`.env` di-g
 - Railway **pre-deploy command**: `/app/migrate up` dijalankan sebelum instance baru menerima traffic (seed `system_settings` default ada di migration `000001`, seed negara ikut `up`).
 - Migration wajib **backward compatible** dengan versi kode sebelumnya (expand → migrate → contract) karena deploy overlap menjalankan versi lama & baru bersamaan sesaat.
 - Rollback: `migrate down 1` manual lewat Railway shell — tidak otomatis.
-- Admin pertama: `ADMIN_PASSWORD=... /app/migrate create-admin admin@alba.app "Admin Alba"` (Railway shell, atau `go run ./cmd/migrate create-admin ...` lokal). Admin berikutnya dibuat via `POST /api/v1/admin/users`.
+- Admin pertama: `ADMIN_PASSWORD=... /app/migrate create-admin admin@trevora.app "Admin Trevora"` (Railway shell, atau `go run ./cmd/migrate create-admin ...` lokal). Admin berikutnya dibuat via `POST /api/v1/admin/users`.
 
 ## 4. Build, Health Check & Zero-downtime
 
@@ -110,7 +110,7 @@ Secret hanya di Railway Variables; repo hanya berisi `.env.example` (`.env` di-g
 
 ## 5. CI/CD (GitHub Actions)
 
-`.github/workflows/ci.yml` (job `test`) pada setiap push ke `main` dan setiap pull request, dengan service container MySQL 8.4 (`alba_test`) dan Redis 7.4, env `TEST_DATABASE_URL=mysql://root:root@127.0.0.1:3306/alba_test` dan `TEST_REDIS_URL=redis://127.0.0.1:6379/1`:
+`.github/workflows/ci.yml` (job `test`) pada setiap push ke `main` dan setiap pull request, dengan service container MySQL 8.4 (`trevora_test`) dan Redis 7.4, env `TEST_DATABASE_URL=mysql://root:root@127.0.0.1:3306/trevora_test` dan `TEST_REDIS_URL=redis://127.0.0.1:6379/1`:
 1. `gofmt -l .` harus kosong.
 2. `go vet ./...`.
 3. `golangci-lint` v2.5.0 (konfigurasi `.golangci.yml`).

@@ -1,6 +1,6 @@
 # Backend Documentation Pack — Traveller Assistant System
 
-Dokumen teknis untuk membangun backend **Traveller Assistant System**, diterjemahkan dari `Alba's product.md`. Ditulis untuk stack: **Go + Gin + GORM + MySQL, modular monolith, deploy di Railway**.
+Dokumen teknis untuk membangun backend **Traveller Assistant System**, diterjemahkan dari `Trevora's product.md`. Ditulis untuk stack: **Go + Gin + GORM + MySQL, modular monolith, deploy di Railway**.
 
 ## Urutan baca yang disarankan
 
@@ -57,7 +57,7 @@ Prasyarat: Go (versi di `go.mod`), Docker (compose), `curl`.
 # 1. Dependensi lokal: MySQL 8.4, Redis 7.4, SeaweedFS S3 (pengganti R2) di port 3306/6379/9000
 docker compose up -d mysql redis s3      # atau: make deps-up
 
-# 2. Buat bucket S3 lokal "alba" (sekali saja)
+# 2. Buat bucket S3 lokal "trevora" (sekali saja)
 make bucket
 
 # 3. Konfigurasi
@@ -72,7 +72,7 @@ make migrate                              # = go run ./cmd/migrate up
 make run
 ```
 
-Dengan `.env.example` apa adanya: pembayaran berjalan manual (admin menambah rekening platform via `POST /api/v1/admin/bank-accounts`, traveller mengunggah bukti, admin approve via `POST /api/v1/admin/payments/{id}/approve`; tidak ada gateway atau fake gateway), email & kode OTP dicetak ke log (`SMTP_USERNAME` kosong), push dicatat di log, endpoint AI menjawab `503 AI_NOT_CONFIGURED` sampai `AI_MODEL` diisi (plus `AI_API_KEY` untuk api.openai.com, atau `AI_BASE_URL` ke server lokal seperti Ollama), Maps `503` sampai `GOOGLE_MAPS_API_KEY` diisi. Admin pertama: `ADMIN_PASSWORD='min-12-karakter' go run ./cmd/migrate create-admin admin@alba.test "Admin"` (login lalu setup TOTP). Cek: `curl localhost:8080/readyz`. Test: `make test-unit`, `make lint`, dan E2E `scripts/e2e_smoke.py` — lihat [10-testing-strategy.md](10-testing-strategy.md).
+Dengan `.env.example` apa adanya: pembayaran berjalan manual (admin menambah rekening platform via `POST /api/v1/admin/bank-accounts`, traveller mengunggah bukti, admin approve via `POST /api/v1/admin/payments/{id}/approve`; tidak ada gateway atau fake gateway), email & kode OTP dicetak ke log (`SMTP_USERNAME` kosong), push dicatat di log, endpoint AI menjawab `503 AI_NOT_CONFIGURED` sampai `AI_MODEL` diisi (plus `AI_API_KEY` untuk api.openai.com, atau `AI_BASE_URL` ke server lokal seperti Ollama), Maps `503` sampai `GOOGLE_MAPS_API_KEY` diisi. Admin pertama: `ADMIN_PASSWORD='min-12-karakter' go run ./cmd/migrate create-admin admin@trevora.test "Admin"` (login lalu setup TOTP). Cek: `curl localhost:8080/readyz`. Test: `make test-unit`, `make lint`, dan E2E `scripts/e2e_smoke.py` — lihat [10-testing-strategy.md](10-testing-strategy.md).
 
 ## Status dokumen
 

@@ -10,7 +10,7 @@ import (
 	"github.com/gorilla/websocket"
 	"github.com/redis/go-redis/v9"
 
-	"github.com/zhafran/alba-backend/internal/platform/authn"
+	"github.com/zhafran/trevora-backend/internal/platform/authn"
 )
 
 const (

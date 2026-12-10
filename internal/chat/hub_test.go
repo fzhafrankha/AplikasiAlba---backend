@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/platform/cache"
+	"github.com/zhafran/trevora-backend/internal/platform/cache"
 )
 
 // Two hubs stand in for two API replicas sharing Redis: an event published on one must reach a

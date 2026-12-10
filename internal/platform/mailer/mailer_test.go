@@ -104,7 +104,7 @@ func startFake(t *testing.T, offerTLS bool) *fakeSMTP {
 
 func newTestMailer(t *testing.T, f *fakeSMTP) *SMTP {
 	host, port, _ := net.SplitHostPort(f.ln.Addr().String())
-	m, err := NewSMTP(host, port, "alba@gmail.com", "app-password", "Alba <alba@gmail.com>")
+	m, err := NewSMTP(host, port, "trevora@gmail.com", "app-password", "Trevora <trevora@gmail.com>")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -115,7 +115,7 @@ func newTestMailer(t *testing.T, f *fakeSMTP) *SMTP {
 func TestSMTPSendsOverSTARTTLS(t *testing.T) {
 	f := startFake(t, true)
 	m := newTestMailer(t, f)
-	err := m.Send(context.Background(), Message{To: "siti@example.com", Subject: "Kode verifikasi Alba", Text: "Kode: 123456", HTML: "<b>123456</b>"})
+	err := m.Send(context.Background(), Message{To: "siti@example.com", Subject: "Kode verifikasi Trevora", Text: "Kode: 123456", HTML: "<b>123456</b>"})
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -123,7 +123,7 @@ func TestSMTPSendsOverSTARTTLS(t *testing.T) {
 		t.Fatal("AUTH was sent before TLS")
 	}
 	body := <-f.data
-	for _, want := range []string{"From: \"Alba\" <alba@gmail.com>", "To: <siti@example.com>", "multipart/alternative", "text/plain; charset=utf-8", "123456", "Message-ID: <"} {
+	for _, want := range []string{"From: \"Trevora\" <trevora@gmail.com>", "To: <siti@example.com>", "multipart/alternative", "text/plain; charset=utf-8", "123456", "Message-ID: <"} {
 		if !strings.Contains(body, want) {
 			t.Errorf("message missing %q:\n%s", want, body)
 		}

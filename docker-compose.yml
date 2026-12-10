@@ -4,9 +4,9 @@ services:
     image: mysql:8.4
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: alba
-      MYSQL_USER: alba
-      MYSQL_PASSWORD: alba
+      MYSQL_DATABASE: trevora
+      MYSQL_USER: trevora
+      MYSQL_PASSWORD: trevora
     command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci", "--default-time-zone=+00:00"]
     ports: ["3306:3306"]
     volumes: [mysql-data:/var/lib/mysql]
@@ -28,6 +28,14 @@ services:
     command: "server -dir=/data -s3 -s3.port=9000 -master.volumeSizeLimitMB=256"
     ports: ["9000:9000"]
     volumes: [s3-data:/data]
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: mailpit
+    restart: unless-stopped
+    ports:
+      - "8025:8025"  # Web UI
+      - "1025:1025"  # SMTP
+    command: ["--smtp", "0.0.0.0:1025", "--listen", "0.0.0.0:8025"]
 
 volumes:
   mysql-data:

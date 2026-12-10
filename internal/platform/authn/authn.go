@@ -71,7 +71,7 @@ func (i *Issuer) issue(userID, role string, adminRoles []string, typ string, ttl
 			IssuedAt:  jwt.NewNumericDate(now),
 			ExpiresAt: jwt.NewNumericDate(exp),
 			ID:        uuid.NewString(),
-			Issuer:    "alba",
+			Issuer:    "trevora",
 		},
 	})
 	s, err := tok.SignedString(i.secret)
@@ -88,7 +88,7 @@ func (i *Issuer) Parse(token, wantType string) (*Claims, error) {
 	c := &Claims{}
 	_, err := jwt.ParseWithClaims(token, c, func(t *jwt.Token) (any, error) {
 		return i.secret, nil
-	}, jwt.WithValidMethods([]string{"HS256"}), jwt.WithIssuer("alba"), jwt.WithExpirationRequired())
+	}, jwt.WithValidMethods([]string{"HS256"}), jwt.WithIssuer("trevora"), jwt.WithExpirationRequired())
 	if err != nil || c.Type != wantType || c.Subject == "" {
 		return nil, ErrInvalidToken
 	}

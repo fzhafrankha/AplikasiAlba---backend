@@ -1,4 +1,4 @@
-module github.com/zhafran/alba-backend
+module github.com/zhafran/trevora-backend
 
 go 1.26.6
 

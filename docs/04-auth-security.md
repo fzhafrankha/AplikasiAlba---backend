@@ -12,7 +12,7 @@ Melayani product.md §49–§51 (Access Control, Security, Privacy). Ini dokumen
 - **Logout:** revoke family refresh token device tersebut (`logout`) atau semua (`logout-all`). Access token tetap valid sampai expired (trade-off stateless JWT) — makanya TTL access token dibuat pendek (15 menit).
 - Semua endpoint protected memverifikasi JWT lewat middleware `Authenticate` (`internal/platform/middleware/middleware.go`), inject `user_id` + `role` ke request context. Saat akun dinonaktifkan/di-suspend, dihapus, atau berganti role, server menulis Redis key `user:revoked_before:{user_id}` (TTL = TTL access token + 1 menit) dan me-revoke refresh token; access token yang diterbitkan sebelum waktu itu ditolak `401 TOKEN_REVOKED`.
 - **Admin TOTP (wajib):** login admin → `mfa_token` (JWT 5 menit, `typ=mfa`, hanya diterima `/auth/mfa/*`) → (`mfa/setup` bila belum enrol) → `mfa/verify` TOTP (RFC 6238, `pquerna/otp`, kode yang sudah dipakai di-blacklist di Redis 90 detik untuk cegah replay, maks 5 percobaan/5 menit) → baru access + refresh token diterbitkan. Karena admin tidak pernah mendapat access token tanpa TOTP, tidak ada claim `mfa` terpisah; route `/admin/*` cukup `RequireRole(admin)`. Secret TOTP terenkripsi AES-GCM.
-- **Email OTP:** 6 digit dari `crypto/rand`, disimpan HMAC-SHA256 dengan key yang **diturunkan dari `ENCRYPTION_KEY`** (`HMAC(ENCRYPTION_KEY, "alba-otp-v1")`, tidak ada env terpisah), TTL 10 menit, maks 5 percobaan, throttle kirim via Redis (1/menit, 5/jam per purpose).
+- **Email OTP:** 6 digit dari `crypto/rand`, disimpan HMAC-SHA256 dengan key yang **diturunkan dari `ENCRYPTION_KEY`** (`HMAC(ENCRYPTION_KEY, "trevora-otp-v1")`, tidak ada env terpisah), TTL 10 menit, maks 5 percobaan, throttle kirim via Redis (1/menit, 5/jam per purpose).
 - **Pembatasan login:** maks 10 percobaan per identifier per 15 menit (Redis) → `429 TOO_MANY_LOGIN_ATTEMPTS`; tidak ada kolom `locked_until`. Plus rate limit per IP untuk semua `/auth/*`.
 
 ## 2. Password & Data Sensitif
@@ -123,7 +123,7 @@ Dicatat (tabel `audit_logs`, dengan IP & `request_id`) untuk aksi admin yang men
 
 ## 9.1 IP klien dari BFF admin dashboard
 
-Dashboard admin memanggil API lewat BFF (Next.js di Vercel), sehingga koneksi ke backend berasal dari IP Vercel. BFF mengirim `X-Alba-BFF-Secret` (= `BFF_SHARED_SECRET`) beserta `X-Alba-Client-IP` dan `X-Alba-Client-UA`; middleware `BFFClient` hanya mempercayai kedua header itu bila secret cocok (`subtle.ConstantTimeCompare`) dan IP valid. IP tersebut dipakai `reqctx` (audit log, `refresh_tokens.ip`), access log, dan rate limiter per IP (`middleware.ClientIP`). Tanpa secret yang benar header diabaikan, sehingga client biasa tidak bisa memalsukan IP.
+Dashboard admin memanggil API lewat BFF (Next.js di Vercel), sehingga koneksi ke backend berasal dari IP Vercel. BFF mengirim `X-Trevora-BFF-Secret` (= `BFF_SHARED_SECRET`) beserta `X-Trevora-Client-IP` dan `X-Trevora-Client-UA`; middleware `BFFClient` hanya mempercayai kedua header itu bila secret cocok (`subtle.ConstantTimeCompare`) dan IP valid. IP tersebut dipakai `reqctx` (audit log, `refresh_tokens.ip`), access log, dan rate limiter per IP (`middleware.ClientIP`). Tanpa secret yang benar header diabaikan, sehingga client biasa tidak bisa memalsukan IP.
 
 ## 10. HTTPS & Transport
 

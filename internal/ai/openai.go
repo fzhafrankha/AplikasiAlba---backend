@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/zhafran/alba-backend/internal/platform/apperr"
+	"github.com/zhafran/trevora-backend/internal/platform/apperr"
 )
 
 // OpenAI talks to any OpenAI-compatible /chat/completions endpoint (OpenAI, OpenRouter, Groq,

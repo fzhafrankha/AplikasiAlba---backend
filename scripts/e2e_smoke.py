@@ -4,8 +4,8 @@
 Requires the development setup: log mailer (SMTP_USERNAME empty, OTP codes read from the API log)
 and S3 storage from docker-compose.
 
-    ADMIN_PASSWORD=... bin/migrate create-admin admin+e2e@alba.test "E2E Admin"
-    python3 scripts/e2e_smoke.py --log api.log --admin-email admin+e2e@alba.test --admin-password ...
+    ADMIN_PASSWORD=... bin/migrate create-admin admin+e2e@trevora.test "E2E Admin"
+    python3 scripts/e2e_smoke.py --log api.log --admin-email admin+e2e@trevora.test --admin-password ...
 """
 import argparse, base64, hashlib, hmac, json, re, struct, sys, time, uuid, urllib.request, urllib.error
 from datetime import date, timedelta
@@ -170,7 +170,7 @@ _, ob = call("POST", "/bookings", {"tour_schedule_id": SCHED, "participant_count
 ok("guide cannot create bookings", err(ob) == "FORBIDDEN")
 
 # manual bank transfer: admin bank account -> instructions -> proof upload -> admin approve
-_, acct = call("POST", "/admin/bank-accounts", {"bank_name": "BCA", "account_number": "1234 5678 90", "account_holder": "PT Alba",
+_, acct = call("POST", "/admin/bank-accounts", {"bank_name": "BCA", "account_number": "1234 5678 90", "account_holder": "PT Trevora",
                                                 "currency": "IDR"}, token=ADMIN, expect=201)
 _, ins = call("GET", f"/bookings/{BOOK}/payment-instructions", token=TRAV, expect=200)
 ok("instructions show amount + IDR account", ins["data"]["amount"] == "3000000" and any(a["id"] == acct["data"]["id"] for a in ins["data"]["bank_accounts"]))
@@ -274,7 +274,7 @@ ok("data export contains bookings and trips", len(exp["data"]["bookings"]) >= 1 
 # ---- admin sub-roles
 _, me = call("GET", "/me", token=ADMIN, expect=200)
 ok("bootstrap admin is super_admin with all permissions", me["data"]["admin_roles"] == ["super_admin"] and "settings.write" in me["data"]["permissions"], me["data"])
-femail = f"finance.{run}@alba.test"
+femail = f"finance.{run}@trevora.test"
 _, fa = call("POST", "/admin/users", {"role": "admin", "admin_roles": ["finance"], "name": "Finance", "email": femail,
                                       "password": "finance-pass-1"}, token=ADMIN, expect=201)
 _, fl = call("POST", "/auth/login", {"identifier": femail, "password": "finance-pass-1"}, expect=200)

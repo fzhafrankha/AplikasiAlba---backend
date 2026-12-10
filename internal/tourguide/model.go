@@ -7,7 +7,7 @@ import (
 	"github.com/shopspring/decimal"
 	"gorm.io/gorm"
 
-	"github.com/zhafran/alba-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
 )
 
 const (

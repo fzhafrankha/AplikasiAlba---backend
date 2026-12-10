@@ -3,9 +3,9 @@ package notification
 import (
 	"github.com/gin-gonic/gin"
 
-	"github.com/zhafran/alba-backend/internal/platform/httpx"
-	"github.com/zhafran/alba-backend/internal/platform/middleware"
-	"github.com/zhafran/alba-backend/internal/platform/response"
+	"github.com/zhafran/trevora-backend/internal/platform/httpx"
+	"github.com/zhafran/trevora-backend/internal/platform/middleware"
+	"github.com/zhafran/trevora-backend/internal/platform/response"
 )
 
 type Handler struct{ svc *Service }

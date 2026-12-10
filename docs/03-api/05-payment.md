@@ -30,7 +30,7 @@ Guide memilih `currency` per schedule dari `system_settings.supported_currencies
 ```json
 { "booking_id": "uuid", "booking_status": "pending", "amount": "1500000", "currency": "IDR",
   "pay_before": "2026-12-10T10:00:00Z",
-  "bank_accounts": [ { "id": "uuid", "bank_name": "BCA", "account_number": "1234567890", "account_holder": "PT Alba",
+  "bank_accounts": [ { "id": "uuid", "bank_name": "BCA", "account_number": "1234567890", "account_holder": "PT Trevora",
                        "currency": "IDR", "swift_code": null, "notes": null, "is_active": true, "display_order": 0, ... } ],
   "latest_payment": null,
   "steps": ["Transfer nominal persis ke salah satu rekening di atas.", "Unggah foto/screenshot bukti transfer sebelum batas waktu.",

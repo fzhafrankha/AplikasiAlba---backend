@@ -14,10 +14,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/zhafran/alba-backend/internal/platform/config"
-	"github.com/zhafran/alba-backend/internal/platform/database"
-	"github.com/zhafran/alba-backend/internal/platform/logger"
-	"github.com/zhafran/alba-backend/seeds"
+	"github.com/zhafran/trevora-backend/internal/platform/config"
+	"github.com/zhafran/trevora-backend/internal/platform/database"
+	"github.com/zhafran/trevora-backend/internal/platform/logger"
+	"github.com/zhafran/trevora-backend/seeds"
 
 	"github.com/google/uuid"
 	"golang.org/x/crypto/bcrypt"

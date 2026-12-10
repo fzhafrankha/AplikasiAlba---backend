@@ -5,7 +5,7 @@ import (
 
 	"github.com/shopspring/decimal"
 
-	"github.com/zhafran/alba-backend/internal/platform/types"
+	"github.com/zhafran/trevora-backend/internal/platform/types"
 )
 
 type ProfileView struct {
